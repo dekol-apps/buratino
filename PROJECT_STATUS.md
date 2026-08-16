@@ -53,8 +53,7 @@ Every scene was written directly from the corresponding passage of
 **Progress: 100% complete (60/60)**
 
 ### Illustration Generation: 60 of 60
-All 60 replacement illustrations are generated and live in `illustration/`;
-the previous third-party images are archived in `illustration-old/`.
+All 60 replacement illustrations are generated and live in `illustration/`.
 `README.html` and `LICENSE` Part 3 now claim full ownership of the new
 artwork, so the copyright question is closed.
 

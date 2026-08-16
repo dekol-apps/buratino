@@ -19,9 +19,10 @@ This is a web-based translation project for the classic Russian children's book 
 - Google Analytics integration
 - Mobile-responsive CSS
 
-⚠️ **Pending:**
-- Copyright/permission resolution for existing illustrations from AST Publisher (Moscow)
-- Permission request status unknown since October 2023
+✅ **Resolved:**
+- The AST Publisher (Moscow) illustrations are no longer used; all 60 images are
+  now original AI-generated artwork owned by the author, and `README.html` /
+  `LICENSE` reflect that.
 
 ## 🎯 Next Plan: Replace Illustrations with AI-Generated Images
 
@@ -66,10 +67,10 @@ The book tells the story of a wooden puppet (Pinocchio-like character) named Bur
 - Treasure hunting
 - Character interactions and friendships
 
-### Files to Update After Image Generation
-- **README.html:** Update the illustration copyright notice (currently mentions AST Publisher)
-  - Remove: Exception section about AST Publisher images
-  - Add: Statement about AI-generated illustrations created in 2026
+### Files Updated After Image Generation
+- **README.html:** ✅ illustration notice now states the images are AI-generated
+  originals created in 2026; the AST Publisher exception is gone
+- **LICENSE:** ✅ Part 3 claims full ownership of the new artwork
 - **index.html:** No changes needed (dynamically loads images)
 - **style.css:** No changes needed
 

@@ -52,17 +52,15 @@ Every scene was written directly from the corresponding passage of
 ### Image Description Files: 60 of 60
 **Progress: 100% complete (60/60)**
 
-Nothing outstanding on the description side. The remaining work is generation
-and review:
+### Illustration Generation: 60 of 60
+All 60 replacement illustrations are generated and live in `illustration/`;
+the previous third-party images are archived in `illustration-old/`.
+`README.html` and `LICENSE` Part 3 now claim full ownership of the new
+artwork, so the copyright question is closed.
 
-1. Generate images 001-012 as a calibration batch, then lock the model, the
-   settings, the seed strategy, and the negative prompt.
-2. Generate the rest in batches of 10-12 using the identical configuration.
-3. Review after every batch against the per-image `consistency_checks` and the
-   red flags in `CONSISTENCY_GUIDE_AI.yaml`.
-4. Replace `illustration/image001.png` … `image060.png`.
-5. Update `README.html` (remove the AST Publisher "Exception" section) and
-   `LICENSE` Part 3 to claim full ownership of the new artwork.
+Optional follow-up: regenerate individual scenes where character details
+drift (Karabas' coat colour, Buratino's cap stripes) or where the prompt had
+to be loosened (006, 009, 048, 060).
 
 ---
 

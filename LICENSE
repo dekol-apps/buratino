@@ -1,6 +1,6 @@
 LICENSE
 
-This repository contains two distinct copyrightable elements, each
+This repository contains three distinct copyrightable elements, each
 governed by its own terms.
 
 ─────────────────────────────────────────────────────────────
@@ -63,14 +63,29 @@ For permissions beyond those stated above, contact:
   Heri Rudini <herirudini@live.com>
 
 ─────────────────────────────────────────────────────────────
-PART 3 — ILLUSTRATIONS (Status Under Review)
+PART 3 — ILLUSTRATIONS (All Rights Reserved)
 ─────────────────────────────────────────────────────────────
 
-Illustrations in the ./illustration/ folder are currently distributed
-under an unresolved licensing status. See ./README.html for details.
+Illustrator/commissioner: Heri Rudini
+Created: 2026
 
-Until the status is clarified, illustrations are included for
-non-commercial reading and reference only. They are NOT released
-under the All Rights Reserved terms in PART 2.
+Copyright © 2026 Heri Rudini. All rights reserved.
+
+Every illustration in the ./illustration/ folder is an original work
+created for this project with AI image generation, directed by Heri
+Rudini from his own scene descriptions and character specifications
+(see ./illustration_descriptions/ and ./CHARACTERS.yaml). None of
+them is derived from, traced from, or copied from any third-party
+artwork.
+
+The third-party illustrations previously used in this project (the
+ones attributed to AST Publisher) are no longer part of the published
+work. They are retained only as an archive in ./illustration-old/ and
+are NOT covered by this license; no rights to them are claimed or
+granted here.
+
+The permissions and restrictions stated in PART 2 apply to these
+illustrations on the same terms, with Heri Rudini credited as the
+author of the illustrations.
 
 ─────────────────────────────────────────────────────────────

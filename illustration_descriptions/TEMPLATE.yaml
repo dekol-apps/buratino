@@ -1,0 +1,78 @@
+# AI-OPTIMIZED FORMAT TEMPLATE
+# All image description files should follow this exact structure
+
+image_id: "001"
+chapter: 1
+scene_title: "Scene Name Here"
+
+# Characters present in this scene
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "action_description"
+    focus: "primary"
+  - name: "Karlo"
+    required: false
+    position: "background_right"
+    state: "action_description"
+    focus: "secondary"
+
+# Objects and props in scene
+objects:
+  - name: "wooden_log"
+    required: true
+    position: "in_hands"
+    detail_level: "minimal"
+  - name: "workshop"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+# Visual requirements (hex codes ONLY, no text descriptions)
+colors:
+  buratino_wood: "#D2B48C"
+  karlo_nose: "#FF0000"
+  malavina_hair: "#4169E1"
+  background: "#8B6F47"
+  workshop_wood: "#654321"
+
+# Strict style requirements
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat_or_minimal_only"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+# Consistency requirements for this image
+consistency_checks:
+  - "buratino_nose_long_pointed"
+  - "buratino_nose_always_visible"
+  - "buratino_limbs_thin_gangly"
+  - "buratino_wood_color_matches"
+  - "line_weight_consistent_with_all"
+  - "character_proportions_match_reference"
+  - "no_photorealism"
+  - "no_complex_details"
+
+# Atmosphere/mood (objective terms only)
+mood:
+  - "surprise"
+  - "discovery"
+  - "confusion"
+
+# What MUST appear
+must_include:
+  - "Buratino's long wooden nose visible"
+  - "Karlo's red nose visible"
+  - "Wooden log in focus"
+  - "Workshop setting minimal but clear"
+
+# What MUST NOT appear
+must_exclude:
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "dark scary tones"

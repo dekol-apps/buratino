@@ -1,0 +1,70 @@
+image_id: "009"
+chapter: 7
+scene_title: "Buratino Jumps to Prompter's Box"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "mid_jump"
+    state: "jumping_to_prompter_box"
+    focus: "primary"
+  - name: "Theater_Puppets"
+    required: false
+    position: "stage"
+    state: "welcoming"
+
+objects:
+  - name: "prompter_box"
+    required: true
+    position: "stage_edge"
+  - name: "audience_seats"
+    required: false
+    position: "foreground"
+  - name: "stage"
+    required: true
+    position: "background"
+  - name: "stage_curtains"
+    required: false
+    position: "backdrop"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_clothes: "#8B4513,#228B22"
+  stage_floor: "#8B4513"
+  curtains: "#8B0000"
+  lights: "#FFD700"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_dynamic_jumping_pose"
+  - "buratino_long_nose_visible"
+  - "prompter_box_clearly_visible"
+  - "stage_theater_setting"
+  - "motion_and_energy_captured"
+
+mood:
+  - "joy"
+  - "excitement"
+  - "spontaneity"
+  - "celebration"
+  - "magical_moment"
+
+must_include:
+  - "Buratino's jumping/climbing pose - DYNAMIC and energetic - PRIMARY FOCUS"
+  - "Prompter's box clearly visible"
+  - "Audience area with seats visible"
+  - "Stage and theater backdrop"
+  - "Buratino's expression of pure joy"
+  - "Sense of motion and excitement"
+
+must_exclude:
+  - "static poses"
+  - "overly realistic theater details"
+  - "too many background characters"
+  - "dark mood"

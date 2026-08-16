@@ -1,0 +1,60 @@
+image_id: "005"
+chapter: 5
+scene_title: "Buratino's Nose Pokes Through Painted Fireplace"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "nose_through_canvas"
+    focus: "primary"
+
+objects:
+  - name: "painted_fireplace"
+    required: true
+    position: "wall"
+  - name: "canvas_hole"
+    required: true
+    position: "fireplace_center"
+  - name: "hidden_door"
+    required: false
+    position: "behind_canvas"
+
+colors:
+  buratino_nose: "#D2B48C"
+  buratino_wood: "#D2B48C"
+  canvas_paint: "#FFD700"
+  canvas_aged: "#CDAA7D"
+  wall: "#8B7355"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_long_nose_through_hole"
+  - "buratino_nose_clearly_poking_through"
+  - "painted_fireplace_visible"
+  - "hole_in_canvas_clear"
+  - "magical_realism_element"
+
+mood:
+  - "hunger"
+  - "desperation"
+  - "discovery"
+  - "whimsical"
+
+must_include:
+  - "Buratino's long nose poking through canvas - PRIMARY FOCUS"
+  - "Painted fireplace visible"
+  - "Hole/tear in canvas where nose pokes through"
+  - "Buratino's expression of hunger/surprise"
+  - "Humble interior"
+
+must_exclude:
+  - "realistic rendering"
+  - "complex backgrounds"
+  - "other characters"

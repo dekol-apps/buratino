@@ -1,0 +1,71 @@
+image_id: "007"
+chapter: 5
+scene_title: "Papa Karlo Gives ABC Book to Buratino"
+
+characters:
+  - name: "Karlo"
+    required: true
+    position: "center_left"
+    state: "presenting_book"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "receiving_book"
+    focus: "primary"
+
+objects:
+  - name: "abc_book"
+    required: true
+    position: "being_handed"
+  - name: "book_letters"
+    required: true
+    position: "on_book_visible"
+  - name: "book_pictures"
+    required: true
+    position: "on_book_visible"
+
+colors:
+  karlo_clothes: "#6B4423"
+  karlo_hair: "#CCCCCC"
+  karlo_nose: "#FF0000"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  book_color: "#DAA520"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_paper_clothes_visible"
+  - "abc_book_prominent_focus"
+  - "book_letters_visible"
+  - "book_illustrations_visible"
+  - "karlo_generous_expression"
+  - "buratino_gratitude_expression"
+
+mood:
+  - "warmth"
+  - "kindness"
+  - "sacrifice"
+  - "love"
+  - "hope"
+
+must_include:
+  - "ABC book clearly visible and prominent - PRIMARY FOCUS"
+  - "Buratino's paper clothing: brown jacket, green shorts, shoes, cap"
+  - "Book's large letters and illustrations visible on pages"
+  - "Karlo's warm, generous expression"
+  - "Buratino's expression of gratitude"
+  - "Emotional warmth in composition"
+
+must_exclude:
+  - "complex backgrounds"
+  - "realistic rendering"
+  - "cold or sad tones"
+  - "other characters"

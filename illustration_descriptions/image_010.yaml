@@ -1,0 +1,74 @@
+image_id: "010"
+chapter: 7
+scene_title: "Karabas Barabas Threatens Buratino"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "menacing"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "terrified"
+    focus: "primary"
+
+objects:
+  - name: "whip"
+    required: false
+    position: "in_hand"
+  - name: "fireplace"
+    required: true
+    position: "background"
+  - name: "theater_stage"
+    required: false
+    position: "background"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_eyes: "#8B0000"
+  karabas_teeth: "#FFFFFF"
+  karabas_skin: "#FFD7A8"
+  karabas_costume: "#4A235A"
+  buratino_wood: "#D2B48C"
+  fireplace_flames: "#FF4500"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_long_beard_floor_length"
+  - "karabas_menacing_expression"
+  - "karabas_bulging_eyes"
+  - "karabas_many_teeth_visible"
+  - "karabas_large_imposing"
+  - "buratino_frightened_expression"
+  - "fireplace_visible_threat"
+  - "size_difference_emphasized"
+
+mood:
+  - "fear"
+  - "danger"
+  - "menace"
+  - "high_stakes"
+  - "dramatic_intensity"
+
+must_include:
+  - "Karabas Barabas's LONG BEARD - PRIMARY FOCUS"
+  - "Menacing expression and bulging eyes"
+  - "Many teeth visible"
+  - "Size difference - Karabas much larger"
+  - "Buratino caught/held in grasp"
+  - "Fireplace threatening in background"
+  - "Buratino's terrified expression"
+
+must_exclude:
+  - "too realistic or grotesque appearance"
+  - "overly dark tones"
+  - "other characters"
+  - "graphic violence"

@@ -1,0 +1,63 @@
+image_id: "002"
+chapter: 2
+scene_title: "Josepi Gives Wood to Karlo"
+
+characters:
+  - name: "Josepi"
+    required: true
+    position: "center_left"
+    state: "handing_over_wood"
+    focus: "primary"
+    distinctive_feature: "red_nose"
+  - name: "Karlo"
+    required: true
+    position: "center_right"
+    state: "receiving_wood"
+    focus: "primary"
+
+objects:
+  - name: "wooden_log"
+    required: true
+    position: "between_hands"
+    detail_level: "minimal"
+  - name: "workshop"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  josepi_nose: "#FF0000"
+  karlo_hair: "#CCCCCC"
+  karlo_clothes: "#6B4423"
+  wooden_log: "#D2B48C"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "josepi_red_nose_visible"
+  - "karlo_very_old_appearance"
+  - "wooden_log_in_transfer"
+  - "line_weight_consistent"
+  - "anime_proportions_maintained"
+
+mood:
+  - "relief"
+  - "transaction"
+  - "friendly_resolution"
+
+must_include:
+  - "Both characters visible"
+  - "Wooden log in transfer/handover"
+  - "Josepi's relief expression"
+  - "Karlo's acceptance posture"
+
+must_exclude:
+  - "complex backgrounds"
+  - "realistic rendering"
+  - "multiple other characters"
+  - "detailed interiors"

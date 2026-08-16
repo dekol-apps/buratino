@@ -1,0 +1,74 @@
+image_id: "011"
+chapter: 8
+scene_title: "Pierrot and Harlequin Beg Karabas for Mercy"
+
+characters:
+  - name: "Pierrot"
+    required: true
+    position: "left"
+    state: "kneeling_begging"
+    focus: "primary"
+  - name: "Harlequin"
+    required: true
+    position: "right"
+    state: "kneeling_begging"
+    focus: "primary"
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "listening"
+    focus: "secondary"
+  - name: "Buratino"
+    required: false
+    position: "between"
+    state: "frightened"
+
+objects:
+  - name: "fireplace"
+    required: true
+    position: "background"
+    state: "with_visible_flames"
+
+colors:
+  pierrot_costume: "#FFFFFF"
+  harlequin_costume: "#FF6347,#4169E1"
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  fireplace_flames: "#FF4500"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "pierrot_kneeling_supplication"
+  - "harlequin_kneeling_supplication"
+  - "emotional_expressions_clear"
+  - "karabas_long_beard_visible"
+  - "prayer_gestures_visible"
+  - "three_distinct_character_designs"
+
+mood:
+  - "desperation"
+  - "compassion"
+  - "emotional_intensity"
+  - "mercy_seeking"
+  - "loyalty_between_characters"
+
+must_include:
+  - "Pierrot and Harlequin on knees - PRIMARY FOCUS"
+  - "Supplication/prayer gestures with hands"
+  - "Emotional expressions showing desperation and compassion"
+  - "Karabas listening with long beard visible"
+  - "Buratino between them - subject of plea"
+  - "Fireplace with visible flames background"
+  - "Theater kitchen setting"
+
+must_exclude:
+  - "overly realistic rendering"
+  - "too much detail in kitchen"
+  - "other characters"
+  - "graphic violence suggested"

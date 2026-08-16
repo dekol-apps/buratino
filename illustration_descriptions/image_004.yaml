@@ -1,0 +1,59 @@
+image_id: "004"
+chapter: 3
+scene_title: "Buratino Takes First Steps"
+
+characters:
+  - name: "Karlo"
+    required: true
+    position: "background_right"
+    state: "instructing"
+    focus: "secondary"
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "standing_wobbly"
+    focus: "primary"
+
+objects:
+  - name: "wooden_floor"
+    required: true
+    position: "ground"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_legs: "#D2B48C"
+  karlo_clothes: "#6B4423"
+  floor: "#8B4513"
+  background: "#A9A9A9"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_thin_wooden_legs_prominent"
+  - "buratino_wobbly_posture"
+  - "buratino_long_nose_visible"
+  - "karlo_instructing_pose"
+  - "first_steps_moment"
+
+mood:
+  - "significant_moment"
+  - "uncertainty"
+  - "learning"
+  - "accomplishment"
+
+must_include:
+  - "Buratino's thin wooden legs clearly visible"
+  - "Wobbly, unsteady standing posture"
+  - "Karlo nearby instructing/watching"
+  - "First-time walking moment"
+  - "Humble interior setting"
+
+must_exclude:
+  - "complex backgrounds"
+  - "realistic rendering"
+  - "other characters"

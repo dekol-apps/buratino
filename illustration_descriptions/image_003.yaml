@@ -1,0 +1,67 @@
+image_id: "003"
+chapter: 3
+scene_title: "Karlo Carving Buratino - Laughing Mouth"
+
+characters:
+  - name: "Karlo"
+    required: true
+    position: "center_left"
+    state: "carving_buratino"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "being_carved_laughing"
+    focus: "primary"
+
+objects:
+  - name: "carving_tools"
+    required: false
+    position: "in_hands"
+  - name: "workbench"
+    required: false
+    position: "background"
+  - name: "painted_fireplace"
+    required: false
+    position: "wall_background"
+
+colors:
+  karlo_clothes: "#6B4423"
+  karlo_hair: "#CCCCCC"
+  buratino_wood: "#D2B48C"
+  buratino_tongue: "#FF69B4"
+  workshop_background: "#8B6F47"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_mouth_laughing_open"
+  - "buratino_tongue_visible_pink"
+  - "buratino_wood_color_correct"
+  - "karlo_aged_appearance"
+  - "magical_whimsical_moment"
+  - "line_weight_consistent"
+
+mood:
+  - "magical"
+  - "whimsical"
+  - "playful"
+  - "discovery"
+
+must_include:
+  - "Buratino's laughing mouth with sticking-out tongue"
+  - "Karlo's hands actively carving"
+  - "Puppet showing personality/life"
+  - "Half-finished puppet body"
+  - "Karlo's concentrated expression"
+
+must_exclude:
+  - "realistic rendering"
+  - "complex details"
+  - "dark tones"
+  - "other characters"

@@ -1,0 +1,66 @@
+image_id: "006"
+chapter: 5
+scene_title: "Buratino Discovers Baby Chick"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "discovering_egg"
+    focus: "primary"
+  - name: "Chick"
+    required: true
+    position: "center_right"
+    state: "emerging_from_egg"
+    focus: "primary"
+
+objects:
+  - name: "egg"
+    required: true
+    position: "basket"
+  - name: "wood_shavings_basket"
+    required: true
+    position: "floor"
+  - name: "eggshell_pieces"
+    required: false
+    position: "scattered"
+
+colors:
+  buratino_wood: "#D2B48C"
+  chick_color: "#FFD700"
+  egg_brown: "#8B6914"
+  basket_brown: "#654321"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "chick_adorable_cute_design"
+  - "chick_fluffy_appearance"
+  - "egg_clear_in_basket"
+  - "buratino_expression_joy"
+  - "sweet_magical_moment"
+
+mood:
+  - "discovery"
+  - "joy"
+  - "sweetness"
+  - "hope_amid_hardship"
+  - "magical"
+
+must_include:
+  - "Cute fluffy baby chick - ADORABLE DESIGN"
+  - "Egg and eggshell pieces visible"
+  - "Basket of wood shavings clearly shown"
+  - "Buratino's joy/surprise expression"
+  - "Chick's grateful expression"
+
+must_exclude:
+  - "realistic rendering"
+  - "ugly or unattractive chick"
+  - "dark tones"
+  - "other characters"

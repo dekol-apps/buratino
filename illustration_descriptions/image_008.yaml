@@ -1,0 +1,70 @@
+image_id: "008"
+chapter: 6
+scene_title: "Buratino Sells ABC Book for Theater Ticket"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "showing_book_to_boy"
+    focus: "primary"
+  - name: "Other_Boy"
+    required: true
+    position: "center_right"
+    state: "examining_book"
+    focus: "secondary"
+
+objects:
+  - name: "abc_book"
+    required: true
+    position: "in_transaction"
+  - name: "puppet_theater_tent"
+    required: false
+    position: "background"
+  - name: "flags"
+    required: false
+    position: "background"
+  - name: "musicians"
+    required: false
+    position: "background"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  book_color: "#DAA520"
+  tent_background: "#FFB6C1"
+  flags_varied: "#FF0000,#00FF00,#0000FF"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "abc_book_visible_in_transaction"
+  - "buratino_paper_clothing_consistent"
+  - "boys_anime_proportions"
+  - "theater_tent_background_festive"
+  - "temptation_moment_captured"
+
+mood:
+  - "temptation"
+  - "conflict"
+  - "negotiation"
+  - "carnival_atmosphere"
+
+must_include:
+  - "ABC book clearly visible in transaction - PRIMARY FOCUS"
+  - "Buratino's reluctant/tempted expression"
+  - "Other boy's interested expression"
+  - "Buratino's paper clothing visible"
+  - "Theater tent and flags in background"
+  - "Street scene suggesting journey"
+
+must_exclude:
+  - "overly detailed background"
+  - "realistic rendering"
+  - "too many other characters"

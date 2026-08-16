@@ -1,0 +1,69 @@
+image_id: "001"
+chapter: 1
+scene_title: "Josepi Discovers Talking Wood"
+
+characters:
+  - name: "Josepi"
+    required: true
+    position: "center"
+    state: "holding_log_with_shock"
+    focus: "primary"
+    age: "very_old"
+    distinctive_feature: "red_nose"
+
+objects:
+  - name: "wooden_log"
+    required: true
+    position: "in_hands"
+    detail_level: "minimal"
+  - name: "workshop"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "workbench"
+    required: false
+    position: "background"
+  - name: "wood_shavings"
+    required: false
+    position: "scattered"
+
+colors:
+  josepi_nose: "#FF0000"
+  josepi_hair: "#CCCCCC"
+  josepi_clothes: "#4A4A4A"
+  wooden_log: "#D2B48C"
+  workshop_background: "#8B6F47"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "josepi_red_nose_prominent"
+  - "josepi_glasses_broken_visible"
+  - "line_weight_matches_all_images"
+  - "buratino_wood_color_matches_all"
+  - "character_proportions_anime_style"
+
+mood:
+  - "surprise"
+  - "discovery"
+  - "confusion"
+  - "slight_fear"
+
+must_include:
+  - "Josepi's red nose prominently visible"
+  - "Old broken glasses held with thread"
+  - "Wooden log clearly visible in hands"
+  - "Expression of shock/surprise on face"
+  - "Workshop setting simple but recognizable"
+
+must_exclude:
+  - "complex backgrounds"
+  - "realistic rendering"
+  - "dark or scary tones"
+  - "multiple additional characters"
+  - "photorealistic details"

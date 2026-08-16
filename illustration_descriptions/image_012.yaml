@@ -1,0 +1,71 @@
+image_id: "012"
+chapter: 8
+scene_title: "Buratino Shows Five Gold Coins"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "showing_coins"
+    focus: "primary"
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center_right"
+    state: "having_shown_mercy"
+    focus: "secondary"
+
+objects:
+  - name: "five_gold_coins"
+    required: true
+    position: "in_hands_visible"
+    detail_level: "prominent"
+  - name: "fireplace"
+    required: false
+    position: "background"
+
+colors:
+  coins_gold: "#FFD700"
+  coins_shine: "#FFFFE0"
+  buratino_wood: "#D2B48C"
+  buratino_clothes: "#8B4513,#228B22"
+  karabas_skin: "#FFD7A8"
+  karabas_beard: "#000000"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "five_gold_coins_clearly_visible"
+  - "coins_shining_golden"
+  - "buratino_joyful_grateful_expression"
+  - "karabas_merciful_side"
+  - "fortune_changing_moment"
+  - "line_weight_consistent"
+
+mood:
+  - "gratitude"
+  - "relief"
+  - "joy"
+  - "hope"
+  - "fortune_changing"
+  - "warmth_despite_villain"
+
+must_include:
+  - "Five gold coins clearly visible and prominent - PRIMARY FOCUS"
+  - "Coins held by Buratino"
+  - "Coins shining/glowing - emphasizing value and importance"
+  - "Buratino's joyful, grateful expression"
+  - "Karabas showing merciful side"
+  - "Gesture of giving or exchange between them"
+  - "Simple theater kitchen setting"
+
+must_exclude:
+  - "overly realistic coin rendering"
+  - "complex backgrounds"
+  - "other characters"
+  - "dark or threatening mood"
+  - "too small coins (must be clearly visible)"

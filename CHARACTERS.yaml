@@ -1,0 +1,457 @@
+# AI-OPTIMIZED CHARACTER SPECIFICATIONS
+# All 25+ characters defined with exact visual specs
+
+characters:
+  buratino:
+    type: "wooden_puppet"
+    appears_in: "all_or_majority"
+    age_appearance: "newborn_child"
+    height_reference: "base_scale"
+    
+    appearance:
+      body:
+        build: "thin_gangly"
+        material: "wood"
+        proportions: "anime_style"
+      
+      nose:
+        length: "long"
+        shape: "pointed"
+        color: "#D2B48C"
+        visibility: "always_prominent"
+      
+      eyes:
+        shape: "round_or_almond"
+        style: "anime"
+        expression: "expressive"
+      
+      limbs:
+        arms: "thin_wooden_visible"
+        legs: "thin_wooden_visible"
+      
+      clothing:
+        jacket:
+          color: "#8B4513"
+          material: "paper"
+          style: "simple_flat"
+        shorts:
+          color: "#228B22"
+          material: "paper"
+          style: "simple_flat"
+        shoes: "leather_scraps"
+        cap: "knitted_with_tassels"
+    
+    consistency_requirements:
+      - "nose_always_visible"
+      - "nose_color_consistent"
+      - "limbs_visible_through_clothes"
+      - "proportions_match_all_images"
+      - "wood_color_exact_match"
+
+  karlo:
+    type: "human_old_man"
+    appears_in: "chapters_1_5_occasional_later"
+    age: "very_old"
+    nickname: "Red_Nose"
+    
+    appearance:
+      face:
+        age_appearance: "very_old_weathered"
+        expression: "kind_tired"
+        wrinkles: "visible"
+      
+      hair:
+        color: "#CCCCCC"
+        style: "white_gray_full"
+      
+      beard:
+        present: true
+        color: "#CCCCCC"
+        style: "old_man"
+      
+      nose:
+        color: "#FF0000"
+        shape: "rounded"
+        visibility: "visible"
+      
+      glasses:
+        present: "sometimes"
+        condition: "broken_held_with_thread"
+      
+      clothing:
+        color: "#6B4423"
+        condition: "poor_ragged_worn"
+      
+      proportions: "old_man_anime"
+    
+    consistency_requirements:
+      - "red_nose_always_visible"
+      - "nose_color_exact_FF0000"
+      - "very_old_appearance_maintained"
+      - "glasses_broken_if_present"
+
+  karabas_barabas:
+    type: "human_villain"
+    appears_in: "chapters_7_8_later_chapters"
+    role: "theater_owner_antagonist"
+    
+    appearance:
+      beard:
+        length: "extremely_long"
+        reaches: "floor"
+        thickness: "thick"
+        color: "#000000"
+        visibility: "always_prominent"
+      
+      eyes:
+        bulging: true
+        expression: "menacing"
+        style: "anime_stylized"
+        not: "realistic_grotesque"
+      
+      mouth:
+        width: "wide"
+        teeth: "many_visible"
+        expression: "threatening"
+        style: "anime"
+      
+      build:
+        size: "large_imposing"
+        proportions: "much_taller_than_others"
+      
+      costume:
+        style: "theater_proprietor"
+        detail_level: "not_overly_detailed"
+      
+      skin:
+        color: "#FFD7A8"
+    
+    consistency_requirements:
+      - "beard_always_prominent"
+      - "beard_length_floor_level"
+      - "beard_color_black"
+      - "menacing_but_not_grotesque"
+      - "size_larger_than_other_characters"
+
+  malavina:
+    type: "human_girl"
+    appears_in: "chapters_9_onwards"
+    role: "main_character_love_interest"
+    importance: "high"
+    
+    appearance:
+      hair:
+        color: "#4169E1"
+        style: "blue_indigo"
+        visibility: "always_visible"
+        distinctive: true
+      
+      age: "young_adolescent"
+      
+      face:
+        expression: "kind_gentle_caring"
+        features: "delicate_gentle"
+      
+      body:
+        build: "thin_graceful"
+        proportions: "anime"
+      
+      height:
+        relative_to_buratino: "taller_when_standing"
+        scale: "1.3x_buratino"
+      
+      clothing:
+        style: "pretty_dresses_gowns"
+        varies: "by_scene"
+    
+    consistency_requirements:
+      - "hair_always_blue"
+      - "hair_color_exact_4169E1"
+      - "delicate_gentle_appearance"
+      - "taller_than_buratino"
+      - "kind_expression_maintained"
+
+  artemon:
+    type: "poodle_dog"
+    appears_in: "chapters_9_onwards"
+    
+    appearance:
+      breed: "poodle"
+      size: "medium_dog"
+      color: "#FFFAF0"
+      fur: "fluffy_well_groomed"
+      
+      features:
+        eyes: "loyal_intelligent_alert"
+        build: "muscular_graceful"
+        expression: "brave_protective"
+    
+    consistency_requirements:
+      - "fluffy_poodle_style"
+      - "light_color_maintained"
+      - "loyal_alert_expression"
+
+  basilio:
+    type: "cat"
+    appears_in: "chapters_9_onwards"
+    role: "con_artist"
+    
+    appearance:
+      eyes:
+        condition: "blind"
+        style: "closed_or_unseeing"
+        visibility: "always_shows_blindness"
+      
+      coloring: "tabby_multicolored"
+      build:
+        normal_state: "lean"
+        fat_governor_state: "fat_round_rotund"
+      
+      when_fat:
+        glasses: "gold_rimmed"
+        proportions: "rotund"
+      
+      expression: "sly_cunning_greedy"
+    
+    consistency_requirements:
+      - "blindness_always_visible"
+      - "blind_eyes_distinctive"
+      - "color_consistent"
+      - "fat_version_different_from_normal"
+
+  alisa:
+    type: "fox"
+    appears_in: "chapters_9_onwards"
+    role: "con_artist_with_basilio"
+    
+    appearance:
+      gait:
+        limping: true
+        lame: true
+        visibility: "always_visible"
+      
+      coloring: "orange_red_brown"
+      
+      features:
+        snout: "pointed_fox"
+        expression: "sly_manipulative"
+        tail: "normal_fox_tail"
+      
+      build: "lean_graceful"
+    
+    consistency_requirements:
+      - "limp_always_visible"
+      - "lame_leg_distinctive"
+      - "orange_color_consistent"
+      - "manipulative_expression"
+
+  pierrot:
+    type: "puppet"
+    appears_in: "chapters_7_onwards"
+    
+    appearance:
+      costume: "white"
+      face:
+        bedak: "white_powder"
+        expression: "sad_gentle_sensitive"
+        shape: "round"
+      
+      sleeves: "long"
+      proportions: "puppet_anime"
+    
+    consistency_requirements:
+      - "white_costume_consistent"
+      - "sad_gentle_expression"
+      - "puppet_proportions_matched"
+
+  harlequin:
+    type: "puppet"
+    appears_in: "chapters_7_onwards"
+    
+    appearance:
+      costume:
+        pattern: "checkered_diamond"
+        colors: "colorful_varied"
+      
+      expression: "playful_mischievous"
+      posture: "acrobatic"
+      proportions: "puppet_anime"
+    
+    consistency_requirements:
+      - "checkered_costume_consistent"
+      - "colorful_pattern_clear"
+      - "playful_expression"
+
+  tortilla:
+    type: "turtle"
+    appears_in: "chapters_10_onwards"
+    
+    appearance:
+      head: "large_with_eye_stalks"
+      expression: "ancient_wise_knowing"
+      shell: "visible_armor_like"
+      behavior: "emerges_from_water"
+    
+    consistency_requirements:
+      - "ancient_appearance"
+      - "wise_demeanor"
+      - "water_habitat"
+
+  doctor_owl:
+    type: "bird_professional"
+    appears_in: "chapters_6_onwards"
+    
+    appearance:
+      species: "owl"
+      features: "large_eyes_wings"
+      manner: "professional_medical"
+      accessories: "stethoscope"
+    
+    consistency_requirements:
+      - "owl_features_clear"
+      - "professional_appearance"
+
+  basilio_as_governor:
+    type: "fox_authority"
+    status: "governor_fat_version"
+    
+    appearance:
+      build: "fat_plump_rotund"
+      proportions: "rounded"
+      less_graceful: true
+    
+    consistency_requirements:
+      - "fat_round_appearance"
+      - "authority_bearing"
+
+  polisi_bulldog:
+    type: "dog_police"
+    quantity: "multiple"
+    
+    appearance:
+      breed: "bulldog"
+      features: "aggressive_menacing"
+      uniform: "police"
+      expression: "fierce_loyal"
+    
+    consistency_requirements:
+      - "bulldog_features_clear"
+      - "police_uniform"
+      - "consistency_across_all_police_dogs"
+
+  cricket:
+    type: "insect"
+    size: "small"
+    
+    appearance:
+      antennae: "visible"
+      body: "insect"
+      age_appearance: "old_wise"
+
+  susyara:
+    type: "rat"
+    size: "large_old"
+    
+    appearance:
+      color: "gray_brown"
+      face: "aggressive"
+      teeth: "visible_menacing"
+      demeanor: "vicious"
+
+  goose:
+    type: "waterfowl"
+    color: "#FFFFFF"
+    
+    appearance:
+      feathers: "white"
+      neck: "graceful"
+      eyes: "kind"
+
+  crow:
+    type: "bird"
+    color: "#000000"
+    
+    appearance:
+      feathers: "black"
+      posture: "perched"
+      age_appearance: "old"
+      expression: "watchful_cunning"
+
+  hare:
+    type: "animal"
+    common_name: "Terwelu"
+    
+    appearance:
+      color: "gray_fur"
+      ears: "long"
+      expression: "nervous_frightened"
+      movement: "fast_moving"
+
+  frog:
+    type: "amphibian"
+    common_name: "Kodok"
+    
+    appearance:
+      color: "#228B22"
+      features: "frog_like"
+      mouth: "croaking"
+
+  mantis:
+    type: "insect"
+    common_name: "Belalang_Sembah"
+    
+    appearance:
+      build: "stick_like_thin"
+      head: "triangular"
+      limbs: "prayer_pose"
+
+  flying_mouse:
+    type: "bat_like"
+    common_name: "Tikus_Terbang"
+    
+    appearance:
+      tail: "no_tail_DISTINCTIVE"
+      body: "bat_like"
+      ability: "can_fly"
+      movement: "not_straight"
+
+  chef:
+    type: "human_profession"
+    common_name: "Koki"
+    
+    appearance:
+      head: "bald"
+      hat: "tall_white_chef"
+      manner: "professional_friendly"
+
+  early_police:
+    type: "human_profession"
+    common_name: "Polisi"
+    
+    appearance:
+      hat: "triangular"
+      mustache: "thick"
+      uniform: "police"
+      manner: "authoritative"
+
+  ox:
+    type: "animal"
+    common_name: "Sapi"
+    
+    appearance:
+      build: "large_bovine"
+      condition: "emaciated"
+      bones: "showing_through_skin"
+      expression: "tired_suffering"
+
+# Global consistency rules for ALL characters
+global_consistency_rules:
+  - "all_characters_anime_proportions"
+  - "all_characters_simple_design"
+  - "all_characters_minimalist_style"
+  - "line_weight_consistent_all_characters"
+  - "color_palette_warm_earthy_whimsical"
+  - "no_photorealistic_rendering"
+  - "no_complex_details"
+  - "distinctive_features_always_visible"
+  - "character_sizes_relative_scale_consistent"

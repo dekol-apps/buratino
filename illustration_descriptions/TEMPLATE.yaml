@@ -32,7 +32,7 @@ objects:
 # Visual requirements (hex codes ONLY, no text descriptions)
 colors:
   buratino_wood: "#D2B48C"
-  karlo_nose: "#FF0000"
+  karlo_nose: "#F0C8A0"
   malavina_hair: "#4169E1"
   background: "#8B6F47"
   workshop_wood: "#654321"

@@ -25,7 +25,7 @@ All 60 illustrations must maintain a unified visual identity to ensure the book 
 #### Karlo (Papa - Old Man)
 - **Face:** Very old, weathered, with white/gray hair and beard
 - **Features:** Kindly expression, wrinkled face, old eyes
-- **Nose:** Red/reddish nose (his nickname "Red Nose")
+- **Nose:** Normal skin tone, rounded (NOT red - the red nose belongs to Josepi)
 - **Clothing:** Poor, ragged clothes, simple and worn
 - **Glasses:** Broken glasses held together with thread (when present)
 - **Proportions:** Old man anime proportions
@@ -196,7 +196,7 @@ Avoid: Realistic rendering, complex details, photorealism, Western comic style, 
 #### Karlo (Always, when present)
 ✓ Very old appearance
 ✓ White/gray hair and beard
-✓ Red nose (nickname)
+✓ Normal skin-tone nose (never red)
 ✓ Kind, tired expression
 ✓ Poor, worn clothing
 ✓ Broken glasses (if shown)
@@ -308,7 +308,7 @@ For each image generation, verify:
 
 **Character-Specific Checks:**
 - [ ] Buratino's LONG nose is visible and prominent
-- [ ] Karlo's RED nose is visible (when present)
+- [ ] Karlo's nose is skin-toned, NOT red (only Josepi has a red nose)
 - [ ] Malavina's BLUE hair is clearly blue (when present)
 - [ ] Karabas's LONG beard reaches floor (when present)
 - [ ] Alisa is LIMPING/lame (when present)

@@ -70,9 +70,10 @@ characters:
         style: "old_man"
       
       nose:
-        color: "#FF0000"
+        color: "#F0C8A0"
         shape: "rounded"
         visibility: "visible"
+        note: "NOT red - the red nose belongs to Josepi only"
       
       glasses:
         present: "sometimes"
@@ -85,8 +86,7 @@ characters:
       proportions: "old_man_anime"
     
     consistency_requirements:
-      - "red_nose_always_visible"
-      - "nose_color_exact_FF0000"
+      - "nose_normal_skin_tone_never_red"
       - "very_old_appearance_maintained"
       - "glasses_broken_if_present"
 

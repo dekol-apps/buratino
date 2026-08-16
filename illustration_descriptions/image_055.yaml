@@ -69,7 +69,7 @@ colors:
   buratino_wood: "#D2B48C"
   malavina_hair: "#4169E1"
   pierrot_costume: "#FFFFFF"
-  karlo_nose: "#FF0000"
+  karlo_nose: "#F0C8A0"
   artemon_fur: "#FFFAF0"
 
 style:
@@ -83,7 +83,7 @@ consistency_checks:
   - "buratino_nose_long_pointed_visible"
   - "buratino_wood_color_matches_all"
   - "buratino_paper_clothes_brown_jacket_green_shorts"
-  - "karlo_red_nose_visible"
+  - "karlo_nose_skin_tone_not_red"
   - "karlo_white_gray_hair_visible"
   - "malavina_hair_blue_exact_4169E1"
   - "malavina_taller_than_buratino"

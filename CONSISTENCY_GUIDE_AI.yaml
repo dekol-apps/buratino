@@ -42,7 +42,8 @@ art_style:
 color_palette:
   buratino_wood: "#D2B48C"
   buratino_nose: "#D2B48C"
-  karlo_nose: "#FF0000"
+  karlo_nose: "#F0C8A0"   # normal skin tone - only Josepi has a red nose
+  josepi_nose: "#FF0000"
   karlo_hair: "#CCCCCC"
   karlo_clothes: "#6B4423"
   malavina_hair: "#4169E1"
@@ -120,10 +121,10 @@ distinctive_features:
       visibility: "when_clothed"
   
   karlo:
-    - feature: "red_nose"
-      color: "#FF0000"
+    - feature: "normal_nose"
+      color: "#F0C8A0"
       visibility: "always_visible"
-      nickname: "Red_Nose"
+      note: "never red - the red nose belongs to Josepi"
     
     - feature: "very_old_appearance"
       visibility: "always"

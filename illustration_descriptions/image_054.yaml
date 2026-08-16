@@ -60,7 +60,7 @@ colors:
   artemon_fur: "#FFFAF0"
   susyara_fur: "#8B7355"
   malavina_hair: "#4169E1"
-  karlo_nose: "#FF0000"
+  karlo_nose: "#F0C8A0"
   candle_flame: "#FFC300"
 
 style:
@@ -79,7 +79,7 @@ consistency_checks:
   - "malavina_taller_than_buratino"
   - "pierrot_white_costume_long_sleeves"
   - "pierrot_face_white_powdered"
-  - "karlo_red_nose_visible"
+  - "karlo_nose_skin_tone_not_red"
   - "karlo_white_gray_hair_visible"
   - "susyara_large_rat_visible_teeth"
   - "bluish_light_as_flat_color_shape_not_glow"

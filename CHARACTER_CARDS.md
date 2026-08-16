@@ -237,7 +237,8 @@
 ## 🎨 COLOR PALETTE QUICK REFERENCE
 
 - **Buratino's wood:** Tan/brown (#D2B48C)
-- **Karlo's nose:** Red (#FF0000 or similar)
+- **Karlo's nose:** Normal skin tone (#F0C8A0) - NOT red
+- **Josepi's nose:** Red (#FF0000)
 - **Malavina's hair:** Blue/Indigo (#4169E1 or similar)
 - **Karabas's beard:** Black (#000000)
 - **Paper jacket:** Brown

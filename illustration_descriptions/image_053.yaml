@@ -51,7 +51,7 @@ colors:
   malavina_hair: "#4169E1"
   pierrot_costume: "#FFFFFF"
   artemon_fur: "#FFFAF0"
-  karlo_nose: "#FF0000"
+  karlo_nose: "#F0C8A0"
   underground_dark: "#4A4A4A"
 
 style:
@@ -70,7 +70,7 @@ consistency_checks:
   - "pierrot_white_costume_long_sleeves"
   - "pierrot_face_white_powdered"
   - "artemon_fluffy_poodle_cream_color"
-  - "karlo_red_nose_visible"
+  - "karlo_nose_skin_tone_not_red"
   - "karlo_white_gray_hair_visible"
   - "single_candle_as_only_light_source_flat_shading"
   - "descending_order_buratino_first_karlo_last"

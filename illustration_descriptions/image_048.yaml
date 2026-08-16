@@ -46,7 +46,7 @@ objects:
 
 colors:
   karlo_hair: "#CCCCCC"
-  karlo_nose: "#FF0000"
+  karlo_nose: "#F0C8A0"
   karlo_clothes: "#6B4423"
   buratino_wood: "#D2B48C"
   malavina_hair: "#4169E1"
@@ -63,7 +63,7 @@ style:
   background_complexity: "minimal"
 
 consistency_checks:
-  - "karlo_red_nose_visible"
+  - "karlo_nose_skin_tone_not_red"
   - "karlo_white_gray_hair_visible"
   - "buratino_nose_long_pointed_visible"
   - "buratino_wood_color_matches_all"

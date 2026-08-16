@@ -114,10 +114,3 @@ buratino/
 7. **Don't worry about quality - consistency is the goal**
 
 ---
-
-## 🔎 KNOWN ISSUES
-
-- `image_012.yaml` is labelled `chapter: 8`, but in `index.html` that
-  illustration sits inside the chapter 9 block. Files `image_013` onwards use
-  the chapter that actually contains the `<img>` tag. Worth reconciling before
-  generation.

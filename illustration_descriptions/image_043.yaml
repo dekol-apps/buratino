@@ -1,0 +1,85 @@
+image_id: "043"
+chapter: 24
+scene_title: "The Voice From the Jug Terrifies Karabas and Duremar"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "frozen_jaw_hanging_open_terrified"
+    focus: "primary"
+  - name: "Duremar"
+    required: true
+    position: "right"
+    state: "crawling_under_the_table"
+    focus: "secondary"
+  - name: "Chef"
+    required: false
+    position: "background_left"
+    state: "watching_astonished"
+    focus: "background"
+
+objects:
+  - name: "clay_jug"
+    required: true
+    position: "on_table_center"
+    detail_level: "prominent"
+  - name: "tavern_table"
+    required: true
+    position: "center_foreground"
+    detail_level: "minimal"
+  - name: "food_and_bones"
+    required: false
+    position: "on_table"
+    detail_level: "minimal"
+
+colors:
+  clay_jug: "#C68642"
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  duremar_coat: "#556B2F"
+  chef_hat: "#FFFFFF"
+  tavern_interior: "#8B6F47"
+  fireplace_flames: "#FF4500"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "duremar_moss_green_coat_visible"
+  - "chef_bald_head_tall_white_hat"
+  - "clay_jug_prominent_on_the_table"
+  - "buratino_not_visible_only_the_jug"
+  - "karabas_bulging_eyes_and_open_jaw"
+  - "duremar_under_the_table"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "fear"
+  - "supernatural_suspense"
+  - "comedy"
+  - "reversal_of_power"
+
+must_include:
+  - "Clay jug on the table as the source of the voice - PRIMARY FOCUS"
+  - "Buratino hidden, NOT visible in this image"
+  - "Karabas frozen with jaw hanging open, Duremar crawling under the table"
+  - "Same tavern interior as images 013 and 014"
+
+must_exclude:
+  - "Buratino visible"
+  - "ghost effects or glow"
+  - "horror rendering"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

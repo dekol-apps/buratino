@@ -1,0 +1,84 @@
+image_id: "024"
+chapter: 16
+scene_title: "The Bulldog Detectives Throw Buratino Into the Swamp"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "thrown_mid_air_toward_water"
+    focus: "primary"
+  - name: "Polisi_Bulldog"
+    required: true
+    position: "center_left"
+    state: "throwing_from_bridge"
+    focus: "secondary"
+    quantity: "two"
+
+objects:
+  - name: "bridge"
+    required: true
+    position: "left_foreground"
+    detail_level: "prominent"
+  - name: "muddy_swamp"
+    required: true
+    position: "bottom"
+    detail_level: "minimal"
+  - name: "green_duckweed"
+    required: true
+    position: "water_surface"
+    detail_level: "minimal"
+  - name: "splash"
+    required: false
+    position: "bottom_right"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  bulldog_fur: "#A9A9A9"
+  police_uniform: "#1C3A5E"
+  swamp_water: "#4F6B4F"
+  duckweed: "#8FBC8F"
+  bridge_wood: "#8B4513"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "bulldog_police_uniform_consistent"
+  - "bulldogs_in_police_uniform_consistent"
+  - "buratino_airborne_arms_and_legs_spread"
+  - "swamp_surface_covered_in_duckweed"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "injustice"
+  - "violence_comic"
+  - "helplessness"
+  - "motion"
+
+must_include:
+  - "Buratino in mid-air being thrown from the bridge - PRIMARY FOCUS"
+  - "Two uniformed bulldog police on the bridge"
+  - "Muddy green swamp with duckweed below"
+  - "Simple bridge silhouette, minimal background"
+
+must_exclude:
+  - "realistic brutality"
+  - "blood"
+  - "complex town background"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

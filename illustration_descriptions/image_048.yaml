@@ -1,0 +1,104 @@
+image_id: "048"
+chapter: 26
+scene_title: "Papa Karlo Carries Everyone Home"
+
+characters:
+  - name: "Karlo"
+    required: true
+    position: "center"
+    state: "walking_home_carrying_the_puppets"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center_top"
+    state: "sitting_on_karlo_neck_shouting_back"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "carried_in_karlo_arm"
+    focus: "secondary"
+  - name: "Pierrot"
+    required: true
+    position: "center"
+    state: "carried_in_karlo_arm"
+    focus: "secondary"
+  - name: "Artemon"
+    required: true
+    position: "left"
+    state: "walking_bandaged_beside_karlo"
+    focus: "secondary"
+  - name: "Karabas_Barabas"
+    required: true
+    position: "background_right"
+    state: "following_head_tilted_up_demanding"
+    focus: "secondary"
+
+objects:
+  - name: "road_to_town"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "hills"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  karlo_hair: "#CCCCCC"
+  karlo_nose: "#FF0000"
+  karlo_clothes: "#6B4423"
+  buratino_wood: "#D2B48C"
+  malavina_hair: "#4169E1"
+  pierrot_costume: "#FFFFFF"
+  artemon_fur: "#FFFAF0"
+  karabas_beard: "#000000"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karlo_red_nose_visible"
+  - "karlo_white_gray_hair_visible"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "karlo_only_slightly_taller_than_buratino_scale_1_1_applied_as_adult_carrying"
+  - "buratino_perched_on_karlo_neck"
+  - "karabas_trailing_behind_smaller_in_perspective"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "safety"
+  - "warmth"
+  - "victory"
+  - "homecoming"
+
+must_include:
+  - "Papa Karlo walking home carrying the puppets, Buratino on his neck"
+  - "Karlo's red nose and white-gray hair clearly visible"
+  - "Artemon walking bandaged beside him"
+  - "Karabas trailing behind, demanding his puppets"
+
+must_exclude:
+  - "crowded composition"
+  - "complex town background"
+  - "sad tone"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

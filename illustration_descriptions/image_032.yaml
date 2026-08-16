@@ -1,0 +1,98 @@
+image_id: "032"
+chapter: 20
+scene_title: "Buratino Brings Pierrot to the Blue-Haired Girl"
+
+characters:
+  - name: "Malavina"
+    required: true
+    position: "center_right"
+    state: "seated_at_doll_table_eyes_wide"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "presenting_pierrot_casually"
+    focus: "primary"
+  - name: "Pierrot"
+    required: true
+    position: "left"
+    state: "stunned_babbling_at_malavina"
+    focus: "primary"
+  - name: "Artemon"
+    required: false
+    position: "background_right"
+    state: "sitting_alert"
+    focus: "background"
+
+objects:
+  - name: "doll_table"
+    required: true
+    position: "center"
+    detail_level: "prominent"
+  - name: "sandy_path"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "blue_flowers"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "butterflies"
+    required: false
+    position: "above_flowers"
+    detail_level: "minimal"
+
+colors:
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  pierrot_costume: "#FFFFFF"
+  artemon_fur: "#FFFAF0"
+  blue_flowers: "#4169E1"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "malavina_blue_hair_exact_color"
+  - "three_puppet_characters_same_scale_system"
+  - "pierrot_lovestruck_expression"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "reunion"
+  - "surprise"
+  - "affection"
+  - "sunny_calm"
+
+must_include:
+  - "Malavina at the doll table, eyes wide open"
+  - "Buratino presenting Pierrot with a casual gesture"
+  - "Pierrot babbling, lovestruck"
+  - "Garden path with blue flowers and a few butterflies, minimal background"
+
+must_exclude:
+  - "complex garden detail"
+  - "many butterflies"
+  - "crowded composition"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -1,0 +1,83 @@
+image_id: "037"
+chapter: 21
+scene_title: "Karabas's Beard Glued to the Pine Trunk"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "beard_wound_around_trunk_dizzy"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "right"
+    state: "sticking_out_tongue_running_away"
+    focus: "secondary"
+
+objects:
+  - name: "italian_pine_trunk"
+    required: true
+    position: "center"
+    detail_level: "prominent"
+  - name: "beard_wrapped_around_trunk"
+    required: true
+    position: "around_trunk"
+    detail_level: "prominent"
+  - name: "resin"
+    required: true
+    position: "on_trunk"
+    detail_level: "minimal"
+  - name: "open_field"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  pine_trunk: "#8B4513"
+  pine_foliage: "#2E8B57"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "beard_visibly_wrapped_multiple_turns_around_trunk"
+  - "karabas_nose_pressed_to_the_trunk"
+  - "buratino_tongue_out_mocking"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "humiliation"
+  - "triumph"
+  - "comedy"
+  - "relief"
+
+must_include:
+  - "Karabas's long black beard wound several turns around the pine trunk"
+  - "His face pressed against the bark, dizzy"
+  - "Buratino running off, tongue stuck out"
+  - "Open field background, minimal detail"
+
+must_exclude:
+  - "pain or injury realism"
+  - "complex bark texture"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

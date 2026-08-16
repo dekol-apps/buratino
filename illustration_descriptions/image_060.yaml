@@ -1,0 +1,65 @@
+image_id: "060"
+chapter: 29
+scene_title: "Portrait: Buratino"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "standing_portrait_pose_cheerful"
+    focus: "primary"
+
+objects:
+  - name: "plain_background"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "knitted_cap_with_tassels"
+    required: true
+    position: "on_his_head"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  plain_background: "#F5F5DC"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "buratino_nose_long_pointed_and_prominent"
+  - "buratino_design_identical_to_image_001_reference"
+  - "single_character_centered_composition"
+  - "background_intentionally_empty"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "cheerfulness"
+  - "closure"
+  - "closing_portrait"
+
+must_include:
+  - "Buratino alone, centered, cheerful standing pose"
+  - "Long pointed nose prominent, thin wooden limbs visible"
+  - "Brown paper jacket, green paper shorts, knitted cap with tassels"
+  - "Deliberately empty background - the emptiness must feel intentional"
+
+must_exclude:
+  - "background scenery"
+  - "other characters"
+  - "different proportions"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

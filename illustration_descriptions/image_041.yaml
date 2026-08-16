@@ -1,0 +1,81 @@
+image_id: "041"
+chapter: 23
+scene_title: "Karabas and Duremar Hunt for the Fugitives"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center_left"
+    state: "following_footprints_furious"
+    focus: "primary"
+  - name: "Duremar"
+    required: true
+    position: "center_right"
+    state: "searching_parting_the_grass"
+    focus: "secondary"
+
+objects:
+  - name: "footprints"
+    required: true
+    position: "foreground"
+    detail_level: "prominent"
+  - name: "campfire_ashes"
+    required: true
+    position: "beside_pine_roots"
+    detail_level: "minimal"
+  - name: "old_pine_roots"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "reeds"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  duremar_coat: "#556B2F"
+  ashes_grey: "#7D7D7D"
+  grass_field: "#6B8E23"
+  pine_foliage: "#2E8B57"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "duremar_moss_green_coat_visible"
+  - "small_footprints_visible_on_the_ground"
+  - "karabas_beard_tucked_or_dragging_consistently"
+  - "duremar_wrinkled_face_and_moss_green_coat"
+  - "cave_hidden_not_noticed_by_them"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "pursuit"
+  - "menace"
+  - "frustration"
+  - "suspense"
+
+must_include:
+  - "Small footprints leading across the ground - PRIMARY FOCUS"
+  - "Karabas furious, Duremar parting the grass"
+  - "Cold campfire ashes among the pine roots"
+  - "Field and pine, minimal background"
+
+must_exclude:
+  - "detailed tracking realism"
+  - "the hidden cave being obvious"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

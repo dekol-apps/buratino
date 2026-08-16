@@ -1,0 +1,89 @@
+image_id: "028"
+chapter: 19
+scene_title: "Pierrot Spies on Karabas and Duremar Behind the Curtain"
+
+characters:
+  - name: "Pierrot"
+    required: true
+    position: "left"
+    state: "peeking_from_behind_curtain"
+    focus: "primary"
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center_right"
+    state: "seated_by_fireplace_tangled_in_beard"
+    focus: "primary"
+  - name: "Duremar"
+    required: true
+    position: "right"
+    state: "standing_soaked_bowing"
+    focus: "secondary"
+
+objects:
+  - name: "curtain"
+    required: true
+    position: "left_foreground"
+    detail_level: "prominent"
+  - name: "fireplace"
+    required: true
+    position: "background_right"
+    detail_level: "minimal"
+  - name: "leech_can_and_net"
+    required: true
+    position: "in_duremar_hands"
+    detail_level: "minimal"
+  - name: "tweezers_and_hooks_on_belt"
+    required: false
+    position: "on_duremar_belt"
+    detail_level: "minimal"
+
+colors:
+  pierrot_costume: "#FFFFFF"
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  duremar_coat: "#556B2F"
+  fireplace_flames: "#FF4500"
+  room_interior: "#8B6F47"
+  curtain: "#B22222"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "duremar_moss_green_coat_visible"
+  - "karabas_beard_reaches_floor_and_tangles"
+  - "duremar_moss_green_shabby_coat"
+  - "duremar_wrinkled_morel_like_face"
+  - "pierrot_only_partly_visible_behind_curtain"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "secrecy"
+  - "eavesdropping"
+  - "conspiracy"
+  - "firelight_warmth"
+
+must_include:
+  - "Pierrot's face peeking from the edge of the curtain"
+  - "Karabas Barabas seated, floor-length beard tangled around him"
+  - "Duremar soaked, in a moss-green coat with can and net"
+  - "Simple fireplace room, minimal props"
+
+must_exclude:
+  - "complex interior detail"
+  - "many props"
+  - "horror lighting"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

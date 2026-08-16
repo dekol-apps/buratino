@@ -1,0 +1,78 @@
+image_id: "031"
+chapter: 19
+scene_title: "Buratino Shows the Golden Key to Pierrot"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "dangling_key_in_front_of_pierrot_nose"
+    focus: "primary"
+  - name: "Pierrot"
+    required: true
+    position: "center_left"
+    state: "sitting_under_bush_astonished"
+    focus: "primary"
+
+objects:
+  - name: "golden_key"
+    required: true
+    position: "in_buratino_raised_hand"
+    detail_level: "prominent"
+  - name: "mimosa_bush"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "dry_leaves"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  golden_key: "#FFD700"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  pierrot_costume: "#FFFFFF"
+  mimosa_green: "#2E8B57"
+  dry_leaves: "#C68642"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "golden_key_same_shape_as_image_026"
+  - "buratino_boastful_proud_expression"
+  - "pierrot_wide_eyed_surprise"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "triumph"
+  - "boasting"
+  - "hope"
+  - "friendship"
+
+must_include:
+  - "Golden key dangled in front of Pierrot's nose - PRIMARY FOCUS"
+  - "Same key design as in image 026"
+  - "Buratino boastful, Pierrot astonished"
+  - "Simple bush and dry leaves, minimal background"
+
+must_exclude:
+  - "different key design"
+  - "complex foliage"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

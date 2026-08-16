@@ -1,0 +1,87 @@
+image_id: "027"
+chapter: 18
+scene_title: "Buratino Wakes Pierrot at the Roadside"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "leaning_over_applying_leech"
+    focus: "primary"
+  - name: "Pierrot"
+    required: true
+    position: "center_left"
+    state: "lying_in_wheel_rut_startled_awake"
+    focus: "primary"
+  - name: "Hare"
+    required: false
+    position: "background_right"
+    state: "standing_nervously_nearby"
+    focus: "background"
+
+objects:
+  - name: "leech"
+    required: true
+    position: "on_pierrot_nose"
+    detail_level: "prominent"
+  - name: "wheel_ruts"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "roadside_grass"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  pierrot_costume: "#FFFFFF"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  hare_fur: "#A9A9A9"
+  leech_body: "#3B3B3B"
+  ground_earth: "#8B6F47"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "hare_gray_fur_long_ears_nervous"
+  - "pierrot_white_long_sleeved_costume"
+  - "pierrot_face_white_powdered_round"
+  - "leech_visible_on_the_nose"
+  - "hare_gray_with_long_ears"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "surprise"
+  - "reunion"
+  - "comedy"
+  - "relief"
+
+must_include:
+  - "Leech attached to Pierrot's nose - PRIMARY FOCUS"
+  - "Pierrot lying in the wheel rut, jolting awake"
+  - "Buratino bent over him, mischievous expression"
+  - "Gray hare waiting nervously at the roadside"
+
+must_exclude:
+  - "gore"
+  - "realistic leech detail"
+  - "dark mood"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

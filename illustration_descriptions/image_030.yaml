@@ -1,0 +1,88 @@
+image_id: "030"
+chapter: 19
+scene_title: "Pierrot Rides the Hare and Meets Buratino"
+
+characters:
+  - name: "Pierrot"
+    required: true
+    position: "center"
+    state: "riding_on_hare_back_clinging"
+    focus: "primary"
+  - name: "Hare"
+    required: true
+    position: "center"
+    state: "leaping_at_full_speed_frightened"
+    focus: "primary"
+  - name: "Buratino"
+    required: false
+    position: "right"
+    state: "watching_amazed"
+    focus: "secondary"
+
+objects:
+  - name: "storm_clouds"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "lightning"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+  - name: "forest_edge"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "rain"
+    required: false
+    position: "overall"
+    detail_level: "minimal"
+
+colors:
+  pierrot_costume: "#FFFFFF"
+  hare_fur: "#A9A9A9"
+  buratino_wood: "#D2B48C"
+  night_sky: "#2C3E50"
+  forest_foliage: "#2E8B57"
+  rain_grey: "#708090"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "hare_gray_fur_long_ears_nervous"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "hare_gray_long_ears_nervous_expression"
+  - "pierrot_gripping_both_hare_ears"
+  - "pierrot_white_costume_visible_at_night"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "flight"
+  - "storm"
+  - "panic"
+  - "comic_ride"
+
+must_include:
+  - "Pierrot riding on the gray hare's back, holding its ears"
+  - "Hare in a full leap, ears back, frightened"
+  - "Storm night sky with a simple lightning shape"
+  - "Minimal forest edge background"
+
+must_exclude:
+  - "heavy rain texture"
+  - "realistic storm rendering"
+  - "true black night"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

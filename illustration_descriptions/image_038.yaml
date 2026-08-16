@@ -1,0 +1,97 @@
+image_id: "038"
+chapter: 22
+scene_title: "Buratino Leads the Company Along the Reed Bank"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "left"
+    state: "marching_in_front_parting_the_reeds"
+    focus: "primary"
+  - name: "Artemon"
+    required: true
+    position: "center"
+    state: "walking_bandaged_carrying_bundles"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "riding_on_artemon_back"
+    focus: "secondary"
+  - name: "Pierrot"
+    required: true
+    position: "right"
+    state: "holding_the_dog_tail"
+    focus: "secondary"
+
+objects:
+  - name: "reeds"
+    required: true
+    position: "both_sides"
+    detail_level: "prominent"
+  - name: "bandages_on_artemon"
+    required: true
+    position: "on_artemon_body"
+    detail_level: "minimal"
+  - name: "two_bundles"
+    required: true
+    position: "on_artemon_back"
+    detail_level: "minimal"
+  - name: "lake"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  artemon_fur: "#FFFAF0"
+  bandage_white: "#FFFFFF"
+  malavina_hair: "#4169E1"
+  pierrot_costume: "#FFFFFF"
+  lake_water: "#4682B4"
+  reed_green: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "artemon_fluffy_poodle_cream_color"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "marching_order_matches_image_034"
+  - "artemon_bandaged_and_limping"
+  - "buratino_proud_chest_out_nose_up"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "victory"
+  - "pride"
+  - "camaraderie"
+  - "calm_after_battle"
+
+must_include:
+  - "Buratino marching first, elbows parting the reeds"
+  - "Bandaged Artemon carrying bundles with Malavina on top"
+  - "Pierrot at the rear holding the tail"
+  - "Lake and reeds, minimal background"
+
+must_exclude:
+  - "battle wounds in realistic detail"
+  - "crowded composition"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

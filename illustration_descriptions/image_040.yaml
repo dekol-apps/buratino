@@ -1,0 +1,82 @@
+image_id: "040"
+chapter: 22
+scene_title: "The Hoopoe Grooms Malavina"
+
+characters:
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "seated_being_groomed"
+    focus: "primary"
+  - name: "Hoopoe"
+    required: true
+    position: "center_right"
+    state: "combing_and_curling_her_hair"
+    focus: "primary"
+  - name: "Frog"
+    required: true
+    position: "left"
+    state: "holding_up_the_glass_fish"
+    focus: "secondary"
+    quantity: "several"
+
+objects:
+  - name: "glass_carp_as_mirror"
+    required: true
+    position: "in_front_of_malavina"
+    detail_level: "prominent"
+  - name: "butterfly_pollen_puff"
+    required: true
+    position: "in_hoopoe_beak"
+    detail_level: "minimal"
+  - name: "cave_interior"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  hoopoe_plumage: "#DEB887"
+  frog_green: "#228B22"
+  glass_fish: "#B0E0E6"
+  cave_stone: "#7D7D7D"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "frog_green_bulging_eyes"
+  - "malavina_blue_hair_exact_color_while_being_curled"
+  - "hoopoe_crest_visible"
+  - "glass_fish_standing_upright_as_a_mirror"
+  - "frogs_same_design_as_image_025"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "vanity_comedy"
+  - "care"
+  - "whimsy"
+  - "calm"
+
+must_include:
+  - "Glass carp standing on its tail used as a mirror - PRIMARY FOCUS"
+  - "Hoopoe bird combing and curling Malavina's blue hair"
+  - "Frogs holding the fish upright"
+  - "Simple cave interior, minimal background"
+
+must_exclude:
+  - "realistic fish rendering"
+  - "complex cave detail"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

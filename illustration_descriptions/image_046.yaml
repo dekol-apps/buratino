@@ -1,0 +1,94 @@
+image_id: "046"
+chapter: 25
+scene_title: "Dragging Artemon Uphill by the Tail"
+
+characters:
+  - name: "Pierrot"
+    required: true
+    position: "center_left"
+    state: "pulling_artemon_tail"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "left"
+    state: "pulling_and_giving_orders"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "helping_to_pull"
+    focus: "secondary"
+  - name: "Artemon"
+    required: true
+    position: "center_right"
+    state: "bandaged_being_dragged_protesting"
+    focus: "primary"
+
+objects:
+  - name: "bandages_on_artemon"
+    required: true
+    position: "on_artemon_body"
+    detail_level: "prominent"
+  - name: "slope"
+    required: true
+    position: "diagonal_background"
+    detail_level: "minimal"
+  - name: "grass"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  artemon_fur: "#FFFAF0"
+  bandage_white: "#FFFFFF"
+  pierrot_costume: "#FFFFFF"
+  malavina_hair: "#4169E1"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "artemon_fluffy_poodle_cream_color"
+  - "artemon_bandaged_same_as_image_038"
+  - "three_characters_pulling_one_tail"
+  - "artemon_indignant_expression"
+  - "diagonal_uphill_composition"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "comic_effort"
+  - "loyalty"
+  - "struggle"
+  - "affection"
+
+must_include:
+  - "Three friends dragging Artemon uphill by his tail - PRIMARY FOCUS"
+  - "Artemon bandaged, protesting with an indignant face"
+  - "Clear uphill diagonal composition"
+  - "Grass slope, minimal background"
+
+must_exclude:
+  - "cruelty tone"
+  - "realistic injury"
+  - "complex terrain"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

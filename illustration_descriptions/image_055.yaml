@@ -1,0 +1,123 @@
+image_id: "055"
+chapter: 28
+scene_title: "The Wonderful Theater Behind the Secret Door"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "foreground_left"
+    state: "standing_mouth_open_in_awe"
+    focus: "primary"
+  - name: "Karlo"
+    required: true
+    position: "foreground_left"
+    state: "standing_amazed_holding_candle"
+    focus: "secondary"
+  - name: "Malavina"
+    required: true
+    position: "foreground_center"
+    state: "amazed"
+    focus: "secondary"
+  - name: "Pierrot"
+    required: true
+    position: "foreground_center"
+    state: "amazed"
+    focus: "secondary"
+  - name: "Artemon"
+    required: true
+    position: "foreground_right"
+    state: "sitting_looking_up"
+    focus: "background"
+  - name: "Cricket"
+    required: true
+    position: "top_right"
+    state: "perched_on_the_green_roof_speaking"
+    focus: "secondary"
+
+objects:
+  - name: "puppet_theater_facade"
+    required: true
+    position: "background_center"
+    detail_level: "prominent"
+  - name: "two_square_towers"
+    required: true
+    position: "background"
+    detail_level: "prominent"
+  - name: "green_tin_roofs"
+    required: true
+    position: "on_towers"
+    detail_level: "minimal"
+  - name: "clock_with_bronze_hands"
+    required: true
+    position: "left_tower"
+    detail_level: "prominent"
+  - name: "round_mosaic_window"
+    required: true
+    position: "right_tower"
+    detail_level: "minimal"
+  - name: "painted_brick_pattern"
+    required: true
+    position: "on_towers"
+    detail_level: "minimal"
+
+colors:
+  theater_roof_tin: "#2E8B57"
+  theater_brick: "#B22222"
+  clock_bronze: "#CD7F32"
+  mosaic_window: "#87CEEB"
+  theater_light_blue: "#87CEEB"
+  buratino_wood: "#D2B48C"
+  malavina_hair: "#4169E1"
+  pierrot_costume: "#FFFFFF"
+  karlo_nose: "#FF0000"
+  artemon_fur: "#FFFAF0"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "karlo_red_nose_visible"
+  - "karlo_white_gray_hair_visible"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "cricket_antennae_visible_old"
+  - "two_square_towers_with_green_tin_roofs"
+  - "clock_faces_with_cheerful_children_faces_at_each_numeral"
+  - "round_mosaic_window_on_the_right_tower"
+  - "cricket_perched_on_the_roof_antennae_visible"
+  - "characters_small_in_foreground_theater_large"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "wonder"
+  - "awe"
+  - "reward"
+  - "joy"
+
+must_include:
+  - "The theater facade with two square towers - PRIMARY FOCUS"
+  - "Green tin roofs, painted small-brick pattern on the towers"
+  - "Clock with bronze hands on the left tower, round mosaic window on the right"
+  - "The Talking Cricket perched on the green roof"
+  - "All five characters small in the foreground, looking up"
+
+must_exclude:
+  - "architectural realism"
+  - "excessive ornament"
+  - "photoreal materials"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

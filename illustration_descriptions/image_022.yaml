@@ -1,0 +1,83 @@
+image_id: "022"
+chapter: 15
+scene_title: "Buratino Follows the Tailless Flying Mouse"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "running_through_grass_following"
+    focus: "primary"
+  - name: "Flying_Mouse"
+    required: true
+    position: "top_right"
+    state: "flying_erratically_up_and_down"
+    focus: "primary"
+    distinctive_feature: "no_tail"
+
+objects:
+  - name: "blue_flowers"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "wet_clover"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "full_moon"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "night_meadow"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  flying_mouse_body: "#3B3B3B"
+  blue_flowers: "#4169E1"
+  grass_field: "#6B8E23"
+  night_sky: "#2C3E50"
+  moonlight: "#FFF8DC"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "flying_mouse_no_tail_distinctive"
+  - "flight_path_wavy_not_straight"
+  - "buratino_running_pose_thin_limbs_visible"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "night_journey"
+  - "temptation"
+  - "eerie_calm"
+  - "motion"
+
+must_include:
+  - "Tailless flying mouse gliding in a wavy up-and-down path"
+  - "Buratino running below through blue flowers"
+  - "Round moon in a simple night sky"
+  - "Minimal meadow background, flat colors"
+
+must_exclude:
+  - "scary bat imagery"
+  - "detailed foliage"
+  - "true black night"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

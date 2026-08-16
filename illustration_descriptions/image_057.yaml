@@ -1,0 +1,111 @@
+image_id: "057"
+chapter: 29
+scene_title: "Buratino Announces the First Show at the New Theater"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "top_center"
+    state: "shouting_from_the_balcony"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "bottom_left"
+    state: "selling_tickets_in_the_glass_booth"
+    focus: "secondary"
+  - name: "Karlo"
+    required: true
+    position: "bottom_right"
+    state: "playing_the_barrel_organ"
+    focus: "secondary"
+  - name: "Artemon"
+    required: false
+    position: "bottom_right"
+    state: "pulling_alisa_out_by_the_tail"
+    focus: "background"
+  - name: "Alisa"
+    required: false
+    position: "bottom_right"
+    state: "being_dragged_out_limping"
+    focus: "background"
+
+objects:
+  - name: "new_linen_tent_theater"
+    required: true
+    position: "background"
+    detail_level: "prominent"
+  - name: "balcony_above_entrance"
+    required: true
+    position: "top_center"
+    detail_level: "minimal"
+  - name: "glass_ticket_booth"
+    required: true
+    position: "bottom_left"
+    detail_level: "prominent"
+  - name: "barrel_organ"
+    required: true
+    position: "in_karlo_hands"
+    detail_level: "minimal"
+  - name: "theater_sign_petir"
+    required: false
+    position: "on_tent"
+    detail_level: "minimal"
+
+colors:
+  tent_linen: "#F5F5DC"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  malavina_hair: "#4169E1"
+  karlo_velvet_jacket: "#4B0082"
+  karlo_nose: "#FF0000"
+  artemon_fur: "#FFFAF0"
+  alisa_fur: "#CC5500"
+  sky: "#87CEEB"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "karlo_red_nose_visible"
+  - "karlo_white_gray_hair_visible"
+  - "artemon_fluffy_poodle_cream_color"
+  - "alisa_limp_always_visible"
+  - "alisa_orange_fox_coloring"
+  - "malavina_blue_hair_with_a_pretty_headband"
+  - "karlo_new_velvet_jacket_but_same_red_nose_and_gray_hair"
+  - "alisa_limp_visible_while_being_dragged"
+  - "buratino_raised_high_on_the_balcony"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "celebration"
+  - "pride"
+  - "festivity"
+  - "new_beginning"
+
+must_include:
+  - "Buratino on the balcony above the entrance, announcing the show"
+  - "Malavina in the glass booth selling tickets, headband in her blue hair"
+  - "Papa Karlo in a new velvet jacket turning the barrel organ"
+  - "New linen tent theater, minimal background"
+
+must_exclude:
+  - "crowded audience detail"
+  - "complex signage"
+  - "realistic fabric texture"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

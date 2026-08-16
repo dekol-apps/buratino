@@ -1,0 +1,75 @@
+image_id: "056"
+chapter: 29
+scene_title: "Karabas Alone Before His Empty Theater"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "sitting_slumped_and_gloomy"
+    focus: "primary"
+
+objects:
+  - name: "old_theater_tent"
+    required: true
+    position: "background"
+    detail_level: "prominent"
+  - name: "leaking_roof_drips"
+    required: true
+    position: "from_tent"
+    detail_level: "minimal"
+  - name: "smoldering_fireplace"
+    required: false
+    position: "background_left"
+    detail_level: "minimal"
+  - name: "drizzle"
+    required: true
+    position: "overall"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  old_tent: "#8B7355"
+  rain_grey: "#708090"
+  fireplace_flames: "#FF4500"
+  puddle_water: "#4F6B4F"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "karabas_beard_reaches_the_ground_even_when_seated"
+  - "rain_as_simple_flat_line_strokes"
+  - "empty_theater_no_audience"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "defeat"
+  - "loneliness"
+  - "gloom"
+  - "quiet_irony"
+
+must_include:
+  - "Karabas slumped and gloomy in front of his empty, leaking tent theater"
+  - "Drizzle drawn as simple flat line strokes"
+  - "No audience anywhere"
+  - "Muted but still warm-earthy palette, minimal background"
+
+must_exclude:
+  - "sympathy-seeking melodrama"
+  - "realistic rain rendering"
+  - "true black tones"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

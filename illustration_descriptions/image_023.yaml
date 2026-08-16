@@ -1,0 +1,94 @@
+image_id: "023"
+chapter: 15
+scene_title: "Buratino Buries the Gold Coins in the Field of Miracles"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "burying_coins_in_small_hole"
+    focus: "primary"
+  - name: "Alisa"
+    required: true
+    position: "background_right"
+    state: "peeking_from_behind_rubbish_heap"
+    focus: "secondary"
+  - name: "Basilio"
+    required: true
+    position: "background_right"
+    state: "peeking_from_behind_rubbish_heap"
+    focus: "secondary"
+
+objects:
+  - name: "four_gold_coins"
+    required: true
+    position: "in_hole"
+    detail_level: "prominent"
+  - name: "small_hole"
+    required: true
+    position: "foreground_center"
+    detail_level: "minimal"
+  - name: "pinch_of_salt"
+    required: true
+    position: "in_buratino_hand"
+    detail_level: "minimal"
+  - name: "puddle_water"
+    required: false
+    position: "foreground_left"
+    detail_level: "minimal"
+  - name: "rubbish_heap"
+    required: true
+    position: "background_right"
+    detail_level: "minimal"
+
+colors:
+  gold_coins: "#FFD700"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  alisa_fur: "#CC5500"
+  basilio_fur: "#8B7355"
+  ground_earth: "#8B6F47"
+  night_sky: "#2C3E50"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "alisa_limp_always_visible"
+  - "alisa_orange_fox_coloring"
+  - "basilio_blind_eyes_visible"
+  - "exactly_four_gold_coins_visible"
+  - "alisa_and_basilio_hidden_but_recognizable"
+  - "buratino_serious_hopeful_expression"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "hope"
+  - "naivety"
+  - "deception_lurking"
+  - "night"
+
+must_include:
+  - "Exactly four gold coins going into the hole - PRIMARY FOCUS"
+  - "Buratino crouching, salt pinch in hand"
+  - "Alisa and Basilio watching from behind the rubbish heap"
+  - "Bare wasteland field, minimal background"
+
+must_exclude:
+  - "five coins"
+  - "detailed rubbish"
+  - "bright daylight"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

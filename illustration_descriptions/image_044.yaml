@@ -1,0 +1,77 @@
+image_id: "044"
+chapter: 24
+scene_title: "Buratino Escapes Riding the Big Rooster"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "riding_rooster_gripping_its_tail"
+    focus: "primary"
+  - name: "Rooster"
+    required: true
+    position: "center"
+    state: "running_with_wings_flapping"
+    focus: "primary"
+
+objects:
+  - name: "tavern_yard"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "dust_trail"
+    required: false
+    position: "behind"
+    detail_level: "minimal"
+  - name: "field_and_forest"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  rooster_feathers: "#B22222"
+  rooster_comb: "#FF0000"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  grass_field: "#6B8E23"
+  tavern_wall: "#8B6F47"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "rooster_red_comb_prominent"
+  - "buratino_astride_and_pulling_the_tail"
+  - "clear_left_to_right_motion"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "escape"
+  - "hilarity"
+  - "speed"
+  - "triumph"
+
+must_include:
+  - "Buratino riding the big rooster, gripping its tail - PRIMARY FOCUS"
+  - "Rooster's red comb clearly visible, wings flapping"
+  - "Strong sense of forward motion"
+  - "Tavern yard behind, minimal background"
+
+must_exclude:
+  - "realistic feather detail"
+  - "cruelty toward the bird"
+  - "crowded background"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

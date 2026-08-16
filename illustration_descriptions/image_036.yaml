@@ -1,0 +1,83 @@
+image_id: "036"
+chapter: 21
+scene_title: "Buratino Drops Two Pine Cones on Karabas"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "top_center"
+    state: "on_pine_branch_dropping_cone"
+    focus: "primary"
+  - name: "Karabas_Barabas"
+    required: true
+    position: "bottom_center"
+    state: "struck_on_the_jaw_squatting"
+    focus: "primary"
+
+objects:
+  - name: "pine_cone_falling"
+    required: true
+    position: "mid_air"
+    detail_level: "prominent"
+  - name: "second_pine_cone"
+    required: true
+    position: "in_buratino_hands"
+    detail_level: "minimal"
+  - name: "italian_pine_trunk"
+    required: true
+    position: "vertical_center"
+    detail_level: "minimal"
+  - name: "resin_on_trunk"
+    required: false
+    position: "on_trunk"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  pine_foliage: "#2E8B57"
+  pine_cone: "#8B4513"
+  sky: "#87CEEB"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "vertical_composition_buratino_above_karabas"
+  - "pine_cone_clearly_in_mid_air"
+  - "karabas_beard_still_floor_length_while_crouched"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "defiance"
+  - "slapstick"
+  - "victory"
+  - "action"
+
+must_include:
+  - "Buratino on the branch above, a pine cone falling toward Karabas"
+  - "Karabas squatting from the blow, jaw open"
+  - "Tall Italian pine trunk connecting the two"
+  - "Simple sky, minimal background"
+
+must_exclude:
+  - "blood or injury detail"
+  - "complex tree texture"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

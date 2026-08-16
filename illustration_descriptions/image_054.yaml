@@ -1,0 +1,111 @@
+image_id: "054"
+chapter: 28
+scene_title: "Light at the Foot of the Stairs"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "pulling_aside_the_felt_curtain"
+    focus: "primary"
+  - name: "Artemon"
+    required: true
+    position: "left"
+    state: "sitting_with_trapped_rat_at_his_feet"
+    focus: "secondary"
+  - name: "Malavina"
+    required: true
+    position: "background_right"
+    state: "climbing_down_backwards"
+    focus: "secondary"
+  - name: "Pierrot"
+    required: true
+    position: "background_right"
+    state: "hopping_down_the_steps"
+    focus: "secondary"
+  - name: "Karlo"
+    required: true
+    position: "background_right"
+    state: "tiptoeing_down_holding_candle"
+    focus: "secondary"
+  - name: "Susyara"
+    required: true
+    position: "foreground_left"
+    state: "caught_in_the_trap"
+    focus: "background"
+
+objects:
+  - name: "felt_curtain"
+    required: true
+    position: "center"
+    detail_level: "prominent"
+  - name: "blue_light_from_portal"
+    required: true
+    position: "center"
+    detail_level: "prominent"
+  - name: "stone_tiles"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "candle"
+    required: true
+    position: "in_karlo_hand"
+    detail_level: "minimal"
+
+colors:
+  theater_light_blue: "#87CEEB"
+  felt_curtain: "#8B7355"
+  stone_wall: "#7D7D7D"
+  buratino_wood: "#D2B48C"
+  artemon_fur: "#FFFAF0"
+  susyara_fur: "#8B7355"
+  malavina_hair: "#4169E1"
+  karlo_nose: "#FF0000"
+  candle_flame: "#FFC300"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "artemon_fluffy_poodle_cream_color"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "karlo_red_nose_visible"
+  - "karlo_white_gray_hair_visible"
+  - "susyara_large_rat_visible_teeth"
+  - "bluish_light_as_flat_color_shape_not_glow"
+  - "susyara_large_rat_with_visible_teeth"
+  - "buratino_pulling_the_curtain_with_both_hands"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "revelation"
+  - "relief"
+  - "curiosity"
+  - "wonder"
+
+must_include:
+  - "Buratino sliding the old felt curtain aside - PRIMARY FOCUS"
+  - "Flat bluish light shape coming through the portal"
+  - "Artemon sitting with the trapped rat Susyara at his feet"
+  - "The others coming down the last steps behind him"
+
+must_exclude:
+  - "realistic glow or bloom"
+  - "dead animal realism"
+  - "horror mood"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -1,0 +1,94 @@
+image_id: "034"
+chapter: 20
+scene_title: "The Escape: Malavina Riding Artemon"
+
+characters:
+  - name: "Artemon"
+    required: true
+    position: "center"
+    state: "running_with_bundles_on_back"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "sitting_on_bundles_in_picnic_dress"
+    focus: "primary"
+  - name: "Pierrot"
+    required: true
+    position: "right"
+    state: "holding_the_dog_tail_running"
+    focus: "secondary"
+  - name: "Buratino"
+    required: true
+    position: "left"
+    state: "leading_the_group_in_front"
+    focus: "primary"
+
+objects:
+  - name: "two_bundles"
+    required: true
+    position: "on_artemon_back"
+    detail_level: "prominent"
+  - name: "tall_grass"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+  - name: "garden_gate"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  artemon_fur: "#FFFAF0"
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  pierrot_costume: "#FFFFFF"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "artemon_fluffy_poodle_cream_color"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "marching_order_buratino_first_then_artemon_then_pierrot"
+  - "artemon_fluffy_cream_poodle"
+  - "malavina_seated_on_bundles"
+  - "all_four_characters_scale_consistent"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "urgency"
+  - "adventure"
+  - "comic_procession"
+  - "determination"
+
+must_include:
+  - "Buratino leading in front, Artemon carrying Malavina on bundles"
+  - "Pierrot behind, gripping Artemon's tail"
+  - "Clear left-to-right movement"
+  - "Tall grass, minimal background"
+
+must_exclude:
+  - "crowded composition"
+  - "detailed luggage"
+  - "background characters"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

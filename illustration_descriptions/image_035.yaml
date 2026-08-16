@@ -1,0 +1,78 @@
+image_id: "035"
+chapter: 21
+scene_title: "Karabas Barabas Leads Two Bulldogs"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "striding_holding_two_leashes"
+    focus: "primary"
+  - name: "Polisi_Bulldog"
+    required: true
+    position: "center_right"
+    state: "straining_on_leashes_snarling"
+    focus: "secondary"
+    quantity: "two"
+
+objects:
+  - name: "leashes"
+    required: true
+    position: "in_karabas_hands"
+    detail_level: "prominent"
+  - name: "forest_edge"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "open_field"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  bulldog_fur: "#A9A9A9"
+  police_uniform: "#1C3A5E"
+  grass_field: "#6B8E23"
+  forest_foliage: "#2E8B57"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "bulldog_police_uniform_consistent"
+  - "karabas_beard_reaches_the_ground"
+  - "karabas_hand_shading_eyes_or_visible_menace"
+  - "exactly_two_bulldogs"
+  - "bulldogs_black_cloth_on_right_front_leg"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "threat"
+  - "pursuit"
+  - "menace"
+  - "open_daylight"
+
+must_include:
+  - "Karabas Barabas striding forward with two bulldogs on leashes"
+  - "His long beard dragging along the ground"
+  - "Exactly two bulldogs, black cloth on the right front leg"
+  - "Forest edge and open field, minimal background"
+
+must_exclude:
+  - "more than two dogs"
+  - "grotesque horror rendering"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

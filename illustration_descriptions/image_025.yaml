@@ -1,0 +1,92 @@
+image_id: "025"
+chapter: 17
+scene_title: "Buratino Floating Among the Swamp Dwellers"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "floating_on_back_kicking_annoyed"
+    focus: "primary"
+  - name: "Frog"
+    required: true
+    position: "right"
+    state: "squatting_on_lily_pad_staring"
+    focus: "secondary"
+    quantity: "three"
+
+objects:
+  - name: "water_beetle"
+    required: true
+    position: "on_buratino_nose"
+    detail_level: "prominent"
+  - name: "tadpoles"
+    required: true
+    position: "around_buratino"
+    detail_level: "minimal"
+  - name: "leeches"
+    required: true
+    position: "near_jacket_pocket"
+    detail_level: "minimal"
+  - name: "lily_pad"
+    required: true
+    position: "right"
+    detail_level: "minimal"
+  - name: "green_duckweed"
+    required: true
+    position: "water_surface"
+    detail_level: "minimal"
+  - name: "moonlight_on_water"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  swamp_water: "#4F6B4F"
+  duckweed: "#8FBC8F"
+  frog_green: "#228B22"
+  beetle_body: "#3B3B3B"
+  moonlight: "#FFF8DC"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "frog_green_bulging_eyes"
+  - "buratino_nose_sticking_up_above_water"
+  - "water_beetle_perched_on_the_nose"
+  - "three_frogs_with_bulging_eyes"
+  - "swamp_creatures_simple_shapes_only"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "annoyance"
+  - "absurdity"
+  - "night_swamp_calm"
+  - "comedy"
+
+must_include:
+  - "Buratino's long nose sticking straight up out of the water - PRIMARY FOCUS"
+  - "A water beetle standing on the tip of the nose"
+  - "Tadpoles and leeches around him, simple shapes"
+  - "Three bulging-eyed frogs on a round lily pad"
+
+must_exclude:
+  - "disgusting realistic creatures"
+  - "murky detailed water"
+  - "horror mood"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

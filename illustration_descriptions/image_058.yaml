@@ -1,0 +1,76 @@
+image_id: "058"
+chapter: 29
+scene_title: "Tortilla Arrives Last With a Golden Ticket"
+
+characters:
+  - name: "Tortilla"
+    required: true
+    position: "center"
+    state: "crawling_in_last_with_ticket_in_mouth"
+    focus: "primary"
+  - name: "Buratino"
+    required: false
+    position: "background_right"
+    state: "blowing_the_trumpet"
+    focus: "background"
+
+objects:
+  - name: "golden_papyrus_ticket"
+    required: true
+    position: "in_tortilla_mouth"
+    detail_level: "prominent"
+  - name: "theater_entrance"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "audience_row_silhouettes"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  golden_ticket: "#FFD700"
+  tortilla_shell: "#8B6F47"
+  tent_linen: "#F5F5DC"
+  buratino_wood: "#D2B48C"
+  theater_interior: "#8B6F47"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "tortilla_large_head_eye_stalks"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "tortilla_design_identical_to_image_026"
+  - "tortilla_large_head_with_eye_stalks"
+  - "golden_ticket_clearly_visible_in_the_mouth"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "warmth"
+  - "closure"
+  - "gentle_humor"
+  - "honor"
+
+must_include:
+  - "Tortilla crawling in last, golden papyrus ticket in her mouth - PRIMARY FOCUS"
+  - "Same Tortilla design as image 026"
+  - "Simple theater entrance behind, audience only as flat silhouettes"
+  - "Minimal background"
+
+must_exclude:
+  - "detailed audience"
+  - "different turtle design"
+  - "complex interior"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

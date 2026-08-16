@@ -1,0 +1,113 @@
+image_id: "049"
+chapter: 26
+scene_title: "The Secret Door Behind the Painted Fireplace"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "holding_up_the_golden_key"
+    focus: "primary"
+  - name: "Karlo"
+    required: true
+    position: "center_left"
+    state: "holding_pliers_clearing_cobwebs"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "left"
+    state: "watching_amazed"
+    focus: "background"
+  - name: "Pierrot"
+    required: true
+    position: "left"
+    state: "watching_amazed"
+    focus: "background"
+  - name: "Artemon"
+    required: false
+    position: "foreground_left"
+    state: "sitting_hungry_watching"
+    focus: "background"
+
+objects:
+  - name: "secret_door"
+    required: true
+    position: "center"
+    detail_level: "prominent"
+  - name: "carved_faces_at_four_corners"
+    required: true
+    position: "on_door"
+    detail_level: "minimal"
+  - name: "carved_long_nosed_dancing_figure"
+    required: true
+    position: "door_center"
+    detail_level: "prominent"
+  - name: "golden_key"
+    required: true
+    position: "in_buratino_hand"
+    detail_level: "prominent"
+  - name: "removed_canvas"
+    required: true
+    position: "leaning_aside"
+    detail_level: "minimal"
+  - name: "cobwebs"
+    required: false
+    position: "around_door"
+    detail_level: "minimal"
+
+colors:
+  secret_door_wood: "#654321"
+  golden_key: "#FFD700"
+  buratino_wood: "#D2B48C"
+  karlo_nose: "#FF0000"
+  karlo_hair: "#CCCCCC"
+  karlo_clothes: "#6B4423"
+  malavina_hair: "#4169E1"
+  pierrot_costume: "#FFFFFF"
+  room_interior: "#8B6F47"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "karlo_red_nose_visible"
+  - "karlo_white_gray_hair_visible"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "golden_key_same_design_as_images_026_and_031"
+  - "door_center_carving_is_a_long_nosed_dancing_figure"
+  - "four_cheerful_faces_at_the_door_corners"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "discovery"
+  - "wonder"
+  - "anticipation"
+  - "family_warmth"
+
+must_include:
+  - "Charred oak secret door with carved faces at four corners - PRIMARY FOCUS"
+  - "A long-nosed little man dancing carved at the center of the door"
+  - "Buratino holding up the golden key, same design as earlier images"
+  - "Removed fireplace canvas leaning aside in the cramped closet room"
+
+must_exclude:
+  - "different key design"
+  - "complex carving detail"
+  - "bright fantasy glow"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -1,0 +1,82 @@
+image_id: "021"
+chapter: 14
+scene_title: "Buratino Locked in the Dark Closet"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "sitting_on_broken_pot_chin_on_hand_sulking"
+    focus: "primary"
+  - name: "Flying_Mouse"
+    required: true
+    position: "top_right"
+    state: "hanging_squeaking_promise"
+    focus: "secondary"
+    distinctive_feature: "no_tail"
+
+objects:
+  - name: "broken_pot"
+    required: true
+    position: "under_buratino"
+    detail_level: "prominent"
+  - name: "spider_webs"
+    required: true
+    position: "corners"
+    detail_level: "minimal"
+  - name: "spiders"
+    required: false
+    position: "corner_top_left"
+    detail_level: "minimal"
+  - name: "closet_walls"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  closet_dark: "#4A4A4A"
+  spider_web: "#CCCCCC"
+  flying_mouse_body: "#3B3B3B"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "flying_mouse_no_tail_distinctive"
+  - "flying_mouse_has_no_tail"
+  - "buratino_sulking_but_not_crying"
+  - "dark_closet_still_readable_flat_color"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "injustice"
+  - "sulking"
+  - "confinement"
+  - "temptation"
+
+must_include:
+  - "Buratino sitting on a broken pot, chin propped on his hand"
+  - "Bat-like flying mouse without a tail hanging in the corner"
+  - "A few simple spider webs in the corners"
+  - "Dark but flat, readable closet interior"
+
+must_exclude:
+  - "true black unreadable scene"
+  - "scary horror mood"
+  - "many spiders"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

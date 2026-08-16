@@ -1,0 +1,82 @@
+image_id: "016"
+chapter: 11
+scene_title: "Buratino Carried Over the Lake by the Goose"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "hanging_from_goose_legs"
+    focus: "primary"
+  - name: "Goose"
+    required: true
+    position: "center_top"
+    state: "flying_with_wide_wings_startled"
+    focus: "primary"
+  - name: "Robber_Tall"
+    required: false
+    position: "bottom_right"
+    state: "reaching_up_missing_him"
+    focus: "background"
+
+objects:
+  - name: "lake_water"
+    required: true
+    position: "bottom"
+    detail_level: "minimal"
+  - name: "moon"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+  - name: "reeds"
+    required: false
+    position: "bottom_left"
+    detail_level: "minimal"
+
+colors:
+  goose_feathers: "#FFFFFF"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  lake_water: "#4682B4"
+  night_sky: "#2C3E50"
+  moonlight: "#FFF8DC"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "goose_white_feathers_graceful_neck"
+  - "goose_white_and_graceful_neck"
+  - "buratino_gripping_goose_legs_with_both_hands"
+  - "flight_direction_readable_left_to_right"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "escape"
+  - "relief"
+  - "comic_absurdity"
+  - "motion"
+
+must_include:
+  - "Buratino dangling from the goose's legs in mid-air - PRIMARY FOCUS"
+  - "Goose wings spread wide, startled expression"
+  - "Lake surface below with a robber reaching up in vain"
+  - "Simple night sky, minimal background"
+
+must_exclude:
+  - "complex water reflections"
+  - "dark unreadable night"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

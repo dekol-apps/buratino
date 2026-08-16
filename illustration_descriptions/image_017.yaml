@@ -1,0 +1,79 @@
+image_id: "017"
+chapter: 12
+scene_title: "Buratino Pounds on Malavina's Door"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "pounding_door_with_hands_and_feet"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "top_right"
+    state: "leaning_from_window_eyes_closed_sleepy"
+    focus: "primary"
+
+objects:
+  - name: "small_house_door"
+    required: true
+    position: "center"
+    detail_level: "prominent"
+  - name: "window"
+    required: true
+    position: "upper_right"
+    detail_level: "minimal"
+  - name: "house_wall"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  house_wall: "#F5F5DC"
+  night_sky: "#2C3E50"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "malavina_blue_curly_hair_exact_color"
+  - "malavina_small_upturned_nose"
+  - "malavina_eyes_closed_sleepy"
+  - "buratino_full_body_against_door"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "desperation"
+  - "sleepiness"
+  - "comic_contrast"
+  - "night"
+
+must_include:
+  - "Buratino hammering the door with both hands and both feet"
+  - "Malavina at the window with blue curly hair and eyes still shut"
+  - "Malavina's small upturned nose visible"
+  - "Small doll-sized house, minimal detail"
+
+must_exclude:
+  - "awake or alarmed Malavina"
+  - "complex architecture"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

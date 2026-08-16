@@ -1,0 +1,88 @@
+image_id: "033"
+chapter: 20
+scene_title: "The Frog Warns of the Coming Danger"
+
+characters:
+  - name: "Frog"
+    required: true
+    position: "center_left"
+    state: "speaking_with_bulging_eyes"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center_right"
+    state: "pale_with_shock"
+    focus: "primary"
+  - name: "Pierrot"
+    required: true
+    position: "right"
+    state: "holding_cocoa_pot_apologizing"
+    focus: "secondary"
+  - name: "Artemon"
+    required: true
+    position: "far_right"
+    state: "shaking_pierrot_collar"
+    focus: "secondary"
+
+objects:
+  - name: "cocoa_pot"
+    required: true
+    position: "in_pierrot_hands"
+    detail_level: "prominent"
+  - name: "cocoa_stain_on_dress"
+    required: true
+    position: "on_malavina_dress"
+    detail_level: "minimal"
+  - name: "doll_table"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  frog_green: "#228B22"
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  cocoa_brown: "#6B4423"
+  pierrot_costume: "#FFFFFF"
+  artemon_fur: "#FFFAF0"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "frog_green_bulging_eyes"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "malavina_face_pale_but_blue_hair_unchanged"
+  - "cocoa_stain_visible_on_dress"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "alarm"
+  - "panic"
+  - "comic_chaos"
+  - "urgency"
+
+must_include:
+  - "Frog speaking, bulging eyes prominent - PRIMARY FOCUS"
+  - "Malavina pale with shock, cocoa stain on her dress"
+  - "Pierrot holding the cocoa pot, Artemon shaking his collar"
+  - "Simple garden table setting"
+
+must_exclude:
+  - "realistic amphibian detail"
+  - "crowded background"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

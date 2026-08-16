@@ -1,0 +1,76 @@
+image_id: "051"
+chapter: 27
+scene_title: "Karabas Barabas Gives the Command"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center"
+    state: "pointing_and_shouting_the_order"
+    focus: "primary"
+  - name: "Early_Police"
+    required: true
+    position: "right"
+    state: "standing_ready_to_obey"
+    focus: "secondary"
+    quantity: "four"
+
+objects:
+  - name: "karlo_closet_door"
+    required: true
+    position: "background_left"
+    detail_level: "prominent"
+  - name: "stairs_of_the_house"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "street"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  police_uniform: "#1C3A5E"
+  street_wall: "#8B6F47"
+  cobblestone: "#7D7D7D"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "karabas_beard_reaches_the_ground"
+  - "karabas_twice_the_height_of_the_puppets_scale"
+  - "same_four_policemen_design_as_image_050"
+  - "commanding_gesture_readable"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "authority_abuse"
+  - "threat"
+  - "urgency"
+
+must_include:
+  - "Karabas Barabas shouting the order with a commanding gesture"
+  - "The same four policemen from image 050 standing ready"
+  - "Karlo's closet door under the stairs behind them"
+  - "Simple street setting, minimal background"
+
+must_exclude:
+  - "different police design"
+  - "complex architecture"
+  - "horror lighting"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

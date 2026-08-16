@@ -1,0 +1,76 @@
+image_id: "014"
+chapter: 10
+scene_title: "The Chef Blocks Buratino at the Tavern Door"
+
+characters:
+  - name: "Chef"
+    required: true
+    position: "center_right"
+    state: "blocking_doorway_raising_meat_skewer"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "trying_to_slip_between_legs_frightened"
+    focus: "primary"
+
+objects:
+  - name: "meat_skewer"
+    required: true
+    position: "in_chef_hands"
+    detail_level: "prominent"
+  - name: "tavern_doorway"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "gold_coin"
+    required: false
+    position: "in_buratino_hand"
+    detail_level: "minimal"
+
+colors:
+  chef_hat: "#FFFFFF"
+  chef_apron: "#F5F5DC"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  gold_coins: "#FFD700"
+  tavern_interior: "#8B6F47"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "chef_bald_head_tall_white_hat"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "chef_thick_mustache_bristling"
+  - "buratino_small_relative_to_chef_legs"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "confrontation"
+  - "intimidation"
+  - "loss"
+  - "comedy"
+
+must_include:
+  - "Chef's tall white hat and bald head clearly visible"
+  - "Meat skewer raised as a threat"
+  - "Buratino low near the chef's legs, trying to escape"
+  - "Size contrast: adult human against small puppet"
+
+must_exclude:
+  - "blood or real violence"
+  - "dark horror tones"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -444,6 +444,103 @@ characters:
       bones: "showing_through_skin"
       expression: "tired_suffering"
 
+  josepi:
+    type: "human_old_man"
+    common_name: "Josepi"
+    appears_in: "chapters_1_2"
+    nickname: "Red_Nose"
+
+    appearance:
+      face:
+        age_appearance: "very_old_weathered"
+        expression: "startled_kind"
+      hair:
+        color: "#CCCCCC"
+      nose:
+        color: "#FF0000"
+        visibility: "always_visible"
+      glasses:
+        present: "sometimes"
+        condition: "broken_held_with_thread"
+      clothing:
+        color: "#4A4A4A"
+        style: "worn_carpenter"
+
+    consistency_requirements:
+      - "red_nose_always_visible"
+      - "distinct_from_karlo_by_clothing_color"
+
+  duremar:
+    type: "human_merchant"
+    common_name: "Duremar"
+    appears_in: "chapters_19_onwards"
+    role: "leech_catcher"
+
+    appearance:
+      face: "wrinkled_like_morel_mushroom"
+      build: "thin_stooped"
+      coat:
+        color: "#556B2F"
+        condition: "shabby_soaked"
+      accessories: ["tweezers_and_hooks_on_belt", "leech_can", "net"]
+      expression: "cunning_servile"
+
+    consistency_requirements:
+      - "moss_green_coat_consistent"
+      - "wrinkled_face_consistent"
+      - "always_shorter_than_karabas"
+
+  robbers:
+    type: "disguise_of_basilio_and_alisa"
+    common_name: "Perampok"
+    appears_in: "chapters_11_12"
+
+    appearance:
+      masks:
+        item: "sack_over_head_with_eye_holes"
+        color: "#C2B280"
+      short_robber: "basilio_shape_with_knife"
+      tall_robber: "alisa_shape_with_funnel_barrel_pistol"
+
+    consistency_requirements:
+      - "always_exactly_two"
+      - "silhouettes_readable_as_cat_and_fox"
+      - "sack_masks_identical_in_all_appearances"
+
+  rooster:
+    type: "bird"
+    common_name: "Ayam_Jago"
+    appears_in: "chapter_24"
+
+    appearance:
+      size: "large"
+      feathers: "#B22222"
+      comb:
+        color: "#FF0000"
+        visibility: "always_prominent"
+      expression: "indignant"
+
+  mole:
+    type: "animal"
+    common_name: "Tikus_Mole"
+    appears_in: "chapter_25"
+
+    appearance:
+      fur: "#4A4A4A"
+      paws: "#FFC0CB"
+      eyes: "blind_shown_as_closed"
+      size: "small"
+
+  hoopoe:
+    type: "bird"
+    common_name: "Burung_Hud_Hud"
+    appears_in: "chapter_22"
+
+    appearance:
+      plumage: "#DEB887"
+      crest: "visible_fan_shape"
+      role: "grooming_malavina"
+
 # Global consistency rules for ALL characters
 global_consistency_rules:
   - "all_characters_anime_proportions"

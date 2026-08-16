@@ -1,0 +1,89 @@
+image_id: "019"
+chapter: 13
+scene_title: "Malavina Doses Buratino With Castor Oil"
+
+characters:
+  - name: "Malavina"
+    required: true
+    position: "center_right"
+    state: "holding_spoon_pinching_his_nose"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "lying_in_bed_resisting_medicine"
+    focus: "primary"
+  - name: "Artemon"
+    required: false
+    position: "background_right"
+    state: "watching_chasing_own_tail"
+    focus: "background"
+
+objects:
+  - name: "castor_oil_bottle"
+    required: true
+    position: "on_bedside"
+    detail_level: "prominent"
+  - name: "spoon"
+    required: true
+    position: "at_buratino_mouth"
+    detail_level: "prominent"
+  - name: "sugar_lump"
+    required: true
+    position: "in_malavina_other_hand"
+    detail_level: "minimal"
+  - name: "doll_bed"
+    required: true
+    position: "center"
+    detail_level: "minimal"
+
+colors:
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  buratino_wood: "#D2B48C"
+  artemon_fur: "#FFFAF0"
+  castor_oil: "#DAA520"
+  bedsheet: "#FFFFFF"
+  room_wall: "#F5F5DC"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "artemon_fluffy_poodle_cream_color"
+  - "malavina_blue_hair_exact_color"
+  - "malavina_firm_adult_like_expression"
+  - "buratino_grimace_of_refusal"
+  - "spoon_and_sugar_lump_both_visible"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "care"
+  - "reluctance"
+  - "comedy"
+  - "recovery"
+
+must_include:
+  - "Spoon of castor oil at Buratino's mouth - PRIMARY FOCUS"
+  - "Malavina pinching his nose with a firm expression"
+  - "Sugar lump ready in her other hand"
+  - "Small doll bed, simple room, minimal props"
+
+must_exclude:
+  - "clinical or realistic medical setting"
+  - "sad tone"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

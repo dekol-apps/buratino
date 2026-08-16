@@ -1,0 +1,84 @@
+image_id: "026"
+chapter: 17
+scene_title: "Tortilla Gives Buratino the Golden Key"
+
+characters:
+  - name: "Tortilla"
+    required: true
+    position: "center_left"
+    state: "emerging_from_water_placing_key"
+    focus: "primary"
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "kneeling_receiving_key_astonished"
+    focus: "primary"
+
+objects:
+  - name: "golden_key"
+    required: true
+    position: "on_leaf_between_them"
+    detail_level: "prominent"
+  - name: "large_round_leaf"
+    required: true
+    position: "center_foreground"
+    detail_level: "minimal"
+  - name: "green_duckweed"
+    required: true
+    position: "water_surface"
+    detail_level: "minimal"
+  - name: "setting_moon"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  golden_key: "#FFD700"
+  tortilla_shell: "#8B6F47"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  swamp_water: "#4F6B4F"
+  duckweed: "#8FBC8F"
+  leaf_green: "#2E8B57"
+  dawn_sky: "#FFDAB9"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "tortilla_large_head_eye_stalks"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "golden_key_small_but_prominent"
+  - "tortilla_ancient_wise_expression"
+  - "key_placed_on_leaf_not_in_hand"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "revelation"
+  - "gift"
+  - "wisdom"
+  - "hope"
+  - "turning_point"
+
+must_include:
+  - "Small golden key lying on the round leaf - PRIMARY FOCUS"
+  - "Tortilla's large head with eye-stalks emerging from the water"
+  - "Buratino leaning in with an astonished expression"
+  - "Swamp edge with duckweed, moon setting behind the hills"
+
+must_exclude:
+  - "oversized key"
+  - "treasure-hoard imagery"
+  - "dark tones"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

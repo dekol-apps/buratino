@@ -1,0 +1,83 @@
+image_id: "018"
+chapter: 12
+scene_title: "Buratino Hung Upside Down From the Oak Branch"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "hanging_upside_down_tied_by_feet"
+    focus: "primary"
+  - name: "Robber_Short"
+    required: true
+    position: "bottom_left"
+    state: "sitting_wringing_wet_tail"
+    focus: "secondary"
+  - name: "Robber_Tall"
+    required: true
+    position: "bottom_right"
+    state: "sitting_waiting_bored"
+    focus: "secondary"
+
+objects:
+  - name: "oak_branch"
+    required: true
+    position: "top"
+    detail_level: "prominent"
+  - name: "rope"
+    required: true
+    position: "around_buratino_feet"
+    detail_level: "prominent"
+  - name: "oak_tree_trunk"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  rope: "#C2B280"
+  oak_foliage: "#2E8B57"
+  dawn_sky: "#FFDAB9"
+  sack_masks: "#C2B280"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "buratino_inverted_nose_still_prominent"
+  - "rope_clearly_tied_at_both_feet"
+  - "robbers_seated_below_bored"
+  - "dawn_light_warm_not_dark"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "helplessness"
+  - "endurance"
+  - "absurdity"
+  - "early_dawn_calm"
+
+must_include:
+  - "Buratino hanging head-down from an oak branch, tied at the feet"
+  - "His long nose still clearly visible while inverted"
+  - "Two masked robbers sitting below the tree, waiting"
+  - "Wind suggested by a few tilted leaves, minimal background"
+
+must_exclude:
+  - "gore"
+  - "distressing realism"
+  - "night darkness"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

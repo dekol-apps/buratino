@@ -1,0 +1,89 @@
+image_id: "013"
+chapter: 10
+scene_title: "Buratino Left With Only a Bread Crust"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "holding_single_bread_crust"
+    focus: "primary"
+  - name: "Alisa"
+    required: true
+    position: "center_right"
+    state: "devouring_food_greedily"
+    focus: "secondary"
+  - name: "Basilio"
+    required: true
+    position: "right"
+    state: "devouring_food_greedily"
+    focus: "secondary"
+
+objects:
+  - name: "tavern_table"
+    required: true
+    position: "center_foreground"
+    detail_level: "minimal"
+  - name: "bread_crust"
+    required: true
+    position: "in_buratino_hands"
+    detail_level: "prominent"
+  - name: "pile_of_food_and_bones"
+    required: true
+    position: "on_table_right"
+    detail_level: "minimal"
+  - name: "fireplace"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  bread_crust: "#C68642"
+  alisa_fur: "#CC5500"
+  basilio_fur: "#8B7355"
+  tavern_interior: "#8B6F47"
+  fireplace_flames: "#FF4500"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "alisa_limp_always_visible"
+  - "alisa_orange_fox_coloring"
+  - "basilio_blind_eyes_visible"
+  - "bread_crust_clearly_single_and_small"
+  - "food_pile_contrast_with_empty_plate"
+  - "alisa_and_basilio_bloated_bellies"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "greed"
+  - "unfairness"
+  - "hunger"
+  - "naivety"
+
+must_include:
+  - "Buratino holding one small bread crust - PRIMARY FOCUS"
+  - "Alisa and Basilio eating a large pile of food and bones"
+  - "Contrast between the empty place of Buratino and the full table"
+  - "Simple tavern interior, minimal props"
+
+must_exclude:
+  - "realistic food rendering"
+  - "many background guests"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

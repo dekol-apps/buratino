@@ -1,0 +1,81 @@
+image_id: "029"
+chapter: 19
+scene_title: "Karabas Catches Pierrot and Topples Over His Beard"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "center_right"
+    state: "lunging_and_falling_tangled_in_beard"
+    focus: "primary"
+  - name: "Pierrot"
+    required: true
+    position: "left"
+    state: "fleeing_toward_window"
+    focus: "primary"
+
+objects:
+  - name: "overturned_chair"
+    required: true
+    position: "center_foreground"
+    detail_level: "prominent"
+  - name: "curtain"
+    required: true
+    position: "left"
+    detail_level: "minimal"
+  - name: "window"
+    required: true
+    position: "far_left"
+    detail_level: "minimal"
+  - name: "fireplace"
+    required: false
+    position: "background_right"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  karabas_eyes: "#8B0000"
+  pierrot_costume: "#FFFFFF"
+  room_interior: "#8B6F47"
+  fireplace_flames: "#FF4500"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "karabas_beard_clearly_tripping_him"
+  - "karabas_bulging_eyes_and_many_teeth"
+  - "karabas_double_buratino_height_scale"
+  - "pierrot_terrified_but_gentle_face"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "rage"
+  - "chaos"
+  - "comedy"
+  - "escape"
+
+must_include:
+  - "Karabas falling backward, tangled in his own long beard"
+  - "Chair overturned mid-air"
+  - "Pierrot fleeing toward the window"
+  - "Simple room, flat colors, minimal props"
+
+must_exclude:
+  - "grotesque or truly frightening villain"
+  - "complex motion blur"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -1,0 +1,68 @@
+image_id: "050"
+chapter: 27
+scene_title: "The Four Policemen Hurry to Karlo's Closet"
+
+characters:
+  - name: "Early_Police"
+    required: true
+    position: "center"
+    state: "marching_in_a_hurry"
+    focus: "primary"
+    quantity: "four"
+
+objects:
+  - name: "triangular_hats"
+    required: true
+    position: "on_police_heads"
+    detail_level: "prominent"
+  - name: "town_street"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "linden_tree"
+    required: false
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  police_uniform: "#1C3A5E"
+  police_hat: "#1C3A5E"
+  skin_tone: "#FFD7A8"
+  street_wall: "#8B6F47"
+  cobblestone: "#7D7D7D"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "exactly_four_policemen"
+  - "triangular_hats_on_all_four"
+  - "identical_uniform_design_for_all_four"
+  - "marching_left_to_right"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "officialdom"
+  - "urgency"
+  - "comic_bureaucracy"
+
+must_include:
+  - "Exactly four policemen hurrying in a row - PRIMARY FOCUS"
+  - "Triangular hats and thick mustaches, identical uniforms"
+  - "Simple town street background"
+  - "Clear direction of movement"
+
+must_exclude:
+  - "different number of police"
+  - "detailed cityscape"
+  - "menacing horror tone"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

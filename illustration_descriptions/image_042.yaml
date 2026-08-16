@@ -1,0 +1,85 @@
+image_id: "042"
+chapter: 23
+scene_title: "Buratino Races Ahead to the Three Minnows Tavern"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_left"
+    state: "running_crouched_through_grass"
+    focus: "primary"
+  - name: "Karabas_Barabas"
+    required: false
+    position: "background_right"
+    state: "walking_toward_tavern"
+    focus: "background"
+  - name: "Duremar"
+    required: false
+    position: "background_right"
+    state: "walking_beside_karabas"
+    focus: "background"
+
+objects:
+  - name: "tavern_signboard"
+    required: true
+    position: "on_the_hill"
+    detail_level: "prominent"
+  - name: "tavern_building"
+    required: true
+    position: "background_center"
+    detail_level: "minimal"
+  - name: "tall_grass"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  karabas_beard: "#000000"
+  duremar_coat: "#556B2F"
+  tavern_wall: "#8B6F47"
+  signboard_wood: "#8B4513"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "duremar_moss_green_coat_visible"
+  - "tavern_matches_design_used_in_images_013_014"
+  - "buratino_crouched_low_and_hidden_by_grass"
+  - "villains_smaller_in_background_scale_correct"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "cunning"
+  - "haste"
+  - "anticipation"
+  - "daylight"
+
+must_include:
+  - "Buratino running crouched through the grass, ahead of the villains"
+  - "Three Minnows tavern with its signboard on the hill"
+  - "Karabas and Duremar smaller, further back on the road"
+  - "Same tavern design as images 013 and 014"
+
+must_exclude:
+  - "different tavern design"
+  - "crowded roadside detail"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -1,0 +1,122 @@
+image_id: "047"
+chapter: 25
+scene_title: "Cornered by Karabas and His Allies"
+
+characters:
+  - name: "Karabas_Barabas"
+    required: true
+    position: "top_right"
+    state: "beckoning_with_sausage_like_finger"
+    focus: "primary"
+  - name: "Duremar"
+    required: true
+    position: "top_right"
+    state: "grinning_beside_karabas"
+    focus: "secondary"
+  - name: "Alisa"
+    required: true
+    position: "top_center"
+    state: "waiting_at_the_crest"
+    focus: "secondary"
+  - name: "Basilio"
+    required: true
+    position: "top_center"
+    state: "waiting_at_the_crest"
+    focus: "secondary"
+  - name: "Buratino"
+    required: true
+    position: "bottom_left"
+    state: "commanding_his_friends_defiant"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "bottom_center"
+    state: "wiping_tears_then_laughing"
+    focus: "secondary"
+  - name: "Pierrot"
+    required: true
+    position: "bottom_center"
+    state: "reciting_defiant_verses"
+    focus: "secondary"
+  - name: "Artemon"
+    required: false
+    position: "bottom_left"
+    state: "bandaged_lying_low"
+    focus: "background"
+
+objects:
+  - name: "hill_crest"
+    required: true
+    position: "upper_third"
+    detail_level: "prominent"
+  - name: "slope"
+    required: true
+    position: "diagonal"
+    detail_level: "minimal"
+  - name: "bundles"
+    required: false
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  karabas_beard: "#000000"
+  karabas_skin: "#FFD7A8"
+  duremar_coat: "#556B2F"
+  alisa_fur: "#CC5500"
+  basilio_fur: "#8B7355"
+  buratino_wood: "#D2B48C"
+  malavina_hair: "#4169E1"
+  pierrot_costume: "#FFFFFF"
+  artemon_fur: "#FFFAF0"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "karabas_beard_reaches_floor"
+  - "karabas_height_double_buratino"
+  - "duremar_moss_green_coat_visible"
+  - "alisa_limp_always_visible"
+  - "alisa_orange_fox_coloring"
+  - "basilio_blind_eyes_visible"
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "villains_above_heroes_below_clear_hierarchy"
+  - "alisa_limp_visible_even_when_standing"
+  - "all_eight_characters_scale_consistent"
+  - "karabas_thick_sausage_like_finger_pointing"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "confrontation"
+  - "defiance"
+  - "danger"
+  - "courage"
+
+must_include:
+  - "Villains on the crest above, heroes cornered below"
+  - "Karabas beckoning with a thick sausage-like finger"
+  - "Alisa limping and Basilio blind-eyed beside them"
+  - "Buratino commanding his friends, defiant"
+
+must_exclude:
+  - "crowded unreadable composition"
+  - "realistic violence"
+  - "dark horror mood"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

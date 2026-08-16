@@ -1,0 +1,102 @@
+image_id: "053"
+chapter: 28
+scene_title: "Down the Dark Underground Stairs"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "top_left"
+    state: "leading_the_way_down"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "following_covering_her_ears"
+    focus: "secondary"
+  - name: "Pierrot"
+    required: true
+    position: "center"
+    state: "following_arm_outstretched"
+    focus: "secondary"
+  - name: "Artemon"
+    required: true
+    position: "center_right"
+    state: "following_shaggy_head_shadowed"
+    focus: "secondary"
+  - name: "Karlo"
+    required: true
+    position: "bottom_right"
+    state: "last_holding_the_candle"
+    focus: "primary"
+
+objects:
+  - name: "candle"
+    required: true
+    position: "in_karlo_hand"
+    detail_level: "prominent"
+  - name: "winding_stone_stairs"
+    required: true
+    position: "diagonal_center"
+    detail_level: "prominent"
+  - name: "shadows_on_wall"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  candle_flame: "#FFC300"
+  stone_wall: "#7D7D7D"
+  stairs_stone: "#8B8B8B"
+  buratino_wood: "#D2B48C"
+  malavina_hair: "#4169E1"
+  pierrot_costume: "#FFFFFF"
+  artemon_fur: "#FFFAF0"
+  karlo_nose: "#FF0000"
+  underground_dark: "#4A4A4A"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "pierrot_white_costume_long_sleeves"
+  - "pierrot_face_white_powdered"
+  - "artemon_fluffy_poodle_cream_color"
+  - "karlo_red_nose_visible"
+  - "karlo_white_gray_hair_visible"
+  - "single_candle_as_only_light_source_flat_shading"
+  - "descending_order_buratino_first_karlo_last"
+  - "malavina_blue_hair_still_readable_in_low_light"
+  - "shadows_as_simple_flat_shapes"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "suspense"
+  - "courage"
+  - "mystery"
+  - "descent"
+
+must_include:
+  - "Winding underground stone stairs, descending diagonally"
+  - "Karlo last, holding the single candle"
+  - "Buratino leading, Malavina covering her ears"
+  - "Shadows as simple flat shapes, no realistic lighting"
+
+must_exclude:
+  - "realistic candlelight glow"
+  - "true black scene"
+  - "horror atmosphere"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

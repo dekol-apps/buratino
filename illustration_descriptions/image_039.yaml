@@ -1,0 +1,91 @@
+image_id: "039"
+chapter: 22
+scene_title: "Buratino Boils Cocoa at the Cave Mouth"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "stirring_pot_over_campfire"
+    focus: "primary"
+  - name: "Malavina"
+    required: false
+    position: "background_right"
+    state: "sulking_with_few_twigs"
+    focus: "background"
+  - name: "Artemon"
+    required: false
+    position: "background_left"
+    state: "resting_bandaged"
+    focus: "background"
+
+objects:
+  - name: "campfire"
+    required: true
+    position: "center_foreground"
+    detail_level: "prominent"
+  - name: "cocoa_pot"
+    required: true
+    position: "over_fire"
+    detail_level: "prominent"
+  - name: "pine_cones_and_twigs"
+    required: true
+    position: "beside_fire"
+    detail_level: "minimal"
+  - name: "cave_mouth"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  fireplace_flames: "#FF4500"
+  cocoa_brown: "#6B4423"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  malavina_hair: "#4169E1"
+  artemon_fur: "#FFFAF0"
+  cave_stone: "#7D7D7D"
+  pine_foliage: "#2E8B57"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "artemon_fluffy_poodle_cream_color"
+  - "fire_flat_orange_shape_not_realistic"
+  - "buratino_self_reliant_confident_expression"
+  - "cave_mouth_simple_dark_arch"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "self_reliance"
+  - "warmth"
+  - "domestic_comedy"
+  - "rest"
+
+must_include:
+  - "Campfire with the cocoa pot over it - PRIMARY FOCUS"
+  - "Buratino doing the work alone, confident"
+  - "Simple cave mouth behind, few twigs and cones on the ground"
+  - "Flat orange fire shape, no realistic glow"
+
+must_exclude:
+  - "realistic fire glow"
+  - "complex rock detail"
+  - "night darkness"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

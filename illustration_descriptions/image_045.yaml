@@ -1,0 +1,78 @@
+image_id: "045"
+chapter: 25
+scene_title: "The Blind Mole Tells Buratino of His Friends"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center_right"
+    state: "lying_face_down_nose_in_the_soil"
+    focus: "primary"
+  - name: "Mole"
+    required: true
+    position: "center_left"
+    state: "emerging_from_molehill_speaking"
+    focus: "primary"
+    distinctive_feature: "blind_eyes_pink_paws"
+
+objects:
+  - name: "molehill"
+    required: true
+    position: "center_left"
+    detail_level: "prominent"
+  - name: "cart_wheel_tracks"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "meadow"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+
+colors:
+  mole_fur: "#4A4A4A"
+  mole_paws: "#FFC0CB"
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  ground_earth: "#8B6F47"
+  grass_field: "#6B8E23"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "mole_pink_paws_visible"
+  - "mole_blind_eyes_shown_as_closed"
+  - "buratino_nose_stuck_into_the_ground"
+  - "buratino_despairing_posture"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "despair"
+  - "loss"
+  - "loyalty_awakening"
+  - "quiet_sorrow"
+
+must_include:
+  - "Buratino face down with his nose stuck into the soil - PRIMARY FOCUS"
+  - "Velvet mole with pink paws emerging from the molehill"
+  - "Mole's blind eyes shown as closed"
+  - "Wheel tracks leading away, minimal meadow background"
+
+must_exclude:
+  - "tears or melodrama"
+  - "realistic animal rendering"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

@@ -1,0 +1,64 @@
+image_id: "059"
+chapter: 29
+scene_title: "Portrait: Malavina"
+
+characters:
+  - name: "Malavina"
+    required: true
+    position: "center"
+    state: "standing_portrait_pose_smiling"
+    focus: "primary"
+
+objects:
+  - name: "plain_background"
+    required: true
+    position: "background"
+    detail_level: "minimal"
+  - name: "headband"
+    required: false
+    position: "in_her_hair"
+    detail_level: "minimal"
+
+colors:
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  skin_tone: "#FFD7A8"
+  plain_background: "#F5F5DC"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "malavina_hair_exact_4169E1"
+  - "same_face_design_as_all_previous_images"
+  - "single_character_centered_composition"
+  - "background_intentionally_empty"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "charm"
+  - "calm"
+  - "closing_portrait"
+
+must_include:
+  - "Malavina alone, centered, standing portrait pose"
+  - "Blue hair in the exact palette color"
+  - "Same face and proportions as all previous images"
+  - "Deliberately empty background - the emptiness must feel intentional"
+
+must_exclude:
+  - "background scenery"
+  - "other characters"
+  - "different hair tone"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

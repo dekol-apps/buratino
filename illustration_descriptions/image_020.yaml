@@ -1,0 +1,84 @@
+image_id: "020"
+chapter: 14
+scene_title: "Buratino Struggles to Learn Writing"
+
+characters:
+  - name: "Buratino"
+    required: true
+    position: "center"
+    state: "nose_dipped_into_inkwell"
+    focus: "primary"
+  - name: "Malavina"
+    required: true
+    position: "center_right"
+    state: "teaching_clenching_fists_tearful"
+    focus: "primary"
+
+objects:
+  - name: "inkwell"
+    required: true
+    position: "on_table"
+    detail_level: "prominent"
+  - name: "paper_with_ink_blot"
+    required: true
+    position: "on_table"
+    detail_level: "prominent"
+  - name: "pen"
+    required: true
+    position: "on_table"
+    detail_level: "minimal"
+  - name: "doll_table"
+    required: true
+    position: "foreground"
+    detail_level: "minimal"
+
+colors:
+  buratino_wood: "#D2B48C"
+  buratino_jacket: "#8B4513"
+  buratino_shorts: "#228B22"
+  malavina_hair: "#4169E1"
+  malavina_dress: "#87CEEB"
+  ink: "#191970"
+  paper: "#FFFFFF"
+  table_wood: "#8B4513"
+
+style:
+  technique: "2d_anime_minimalist"
+  line_weight: "consistent"
+  shading: "flat"
+  detail_level: "low"
+  background_complexity: "minimal"
+
+consistency_checks:
+  - "buratino_nose_long_pointed_visible"
+  - "buratino_wood_color_matches_all"
+  - "buratino_paper_clothes_brown_jacket_green_shorts"
+  - "malavina_hair_blue_exact_4169E1"
+  - "malavina_taller_than_buratino"
+  - "buratino_nose_inside_inkwell_visible"
+  - "ink_blot_on_paper_visible"
+  - "malavina_blue_hair_exact_color"
+  - "buratino_frightened_expression"
+  - "line_weight_consistent_with_all_60"
+  - "character_proportions_match_reference"
+
+mood:
+  - "frustration"
+  - "comedy"
+  - "stubbornness"
+  - "schooling"
+
+must_include:
+  - "Buratino's long nose dipped into the inkwell - PRIMARY FOCUS"
+  - "Ink blot dripping onto the white paper"
+  - "Malavina with clenched fists, close to tears"
+  - "Small doll table and simple garden or room, minimal background"
+
+must_exclude:
+  - "complex classroom setting"
+  - "other characters"
+  - "photorealistic rendering"
+  - "complex backgrounds"
+  - "3D elements"
+  - "western comic style"
+  - "complex shading or gradients"

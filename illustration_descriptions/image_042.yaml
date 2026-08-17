@@ -1,37 +1,37 @@
 image_id: "042"
 chapter: 23
-scene_title: "Buratino Races Ahead to the Three Minnows Tavern"
+scene_title: "Buratino Races Uphill Ahead to the Three Minnows Tavern"
 
 characters:
   - name: "Buratino"
     required: true
-    position: "center_left"
-    state: "running_crouched_through_grass"
-    focus: "primary"
+    position: "center"
+    state: "running_crouched_through_grass_uphill"
+    focus: "background"
   - name: "Karabas_Barabas"
     required: false
-    position: "background_right"
-    state: "walking_toward_tavern"
+    position: "end_right"
+    state: "walking_toward_hill"
     focus: "background"
   - name: "Duremar"
     required: false
-    position: "background_right"
+    position: "end_right"
     state: "walking_beside_karabas"
     focus: "background"
 
 objects:
-  - name: "tavern_signboard"
-    required: true
-    position: "on_the_hill"
-    detail_level: "prominent"
   - name: "tavern_building"
     required: true
-    position: "background_center"
-    detail_level: "minimal"
-  - name: "tall_grass"
+    position: "top_of_the_hill"
+    detail_level: "triangle_stair_shaped_like_the_step_of_freemasonry"
+  - name: "tavern_signboard"
     required: true
-    position: "foreground"
-    detail_level: "minimal"
+    position: "beside_tavern_building"
+    detail_level: "high_and_small_showing_three_minnows"
+  - name: "hill"
+    required: true
+    position: "start_from_the_right_ascending_to_the_left"
+    detail_level: "minimal_with_grass_and_bushes"
 
 colors:
   buratino_wood: "#D2B48C"
@@ -94,13 +94,12 @@ mood:
   - "daylight"
 
 must_include:
-  - "Buratino running crouched through the grass, ahead of the villains"
+  - "Buratino running crouched through the grass, in the middle of the hill"
   - "Three Minnows tavern with its signboard on the hill"
-  - "Karabas and Duremar smaller, further back on the road"
-  - "Same tavern design as images 013 and 014"
+  - "Karabas and Duremar smaller, further down on the road"
+  - "Tavern building with shape that almost triangle mimicking the symbol of the step of freemasonry"
 
 must_exclude:
-  - "different tavern design"
   - "crowded roadside detail"
   - "photorealistic rendering"
   - "complex backgrounds"

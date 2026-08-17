@@ -13,14 +13,14 @@ characters:
     position: "center_top"
     state: "flying_with_wide_wings_startled"
     focus: "primary"
-  - name: "Robber_Tall"
+  - name: "Fox The Robber"
     required: false
-    position: "bottom_right"
+    position: "by_the_lakeside"
     state: "reaching_up_missing_him"
     focus: "background"
 
 objects:
-  - name: "lake_water"
+  - name: "lake"
     required: true
     position: "bottom"
     detail_level: "minimal"
@@ -30,7 +30,7 @@ objects:
     detail_level: "minimal"
   - name: "reeds"
     required: false
-    position: "bottom_left"
+    position: "lakeside"
     detail_level: "minimal"
 
 colors:
@@ -78,7 +78,7 @@ mood:
 must_include:
   - "Buratino dangling from the goose's legs in mid-air - PRIMARY FOCUS"
   - "Goose wings spread wide, startled expression"
-  - "Lake surface below with a robber reaching up in vain"
+  - "Lake surface below with a fox as the robber reaching up in vain"
   - "Simple night sky, minimal background"
 
 must_exclude:

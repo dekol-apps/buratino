@@ -6,7 +6,7 @@ characters:
   - name: "Malavina"
     required: true
     position: "center_right"
-    state: "holding_spoon_pinching_his_nose"
+    state: "holding_spoon_feeding_buratino"
     focus: "primary"
   - name: "Buratino"
     required: true
@@ -16,7 +16,7 @@ characters:
   - name: "Artemon"
     required: false
     position: "background_right"
-    state: "watching_chasing_own_tail"
+    state: "watching_excitedly"
     focus: "background"
 
 objects:
@@ -86,7 +86,7 @@ mood:
 
 must_include:
   - "Spoon of castor oil at Buratino's mouth - PRIMARY FOCUS"
-  - "Malavina pinching his nose with a firm expression"
+  - "Malavina feeding Buratino with a firm expression"
   - "Sugar lump ready in her other hand"
   - "Small doll bed, simple room, minimal props"
 

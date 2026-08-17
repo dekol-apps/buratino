@@ -1,20 +1,20 @@
 image_id: "015"
 chapter: 11
-scene_title: "The Two Robbers Chase Buratino"
+scene_title: "The Two Full Masked Robbers Chase Buratino"
 
 characters:
   - name: "Buratino"
     required: true
     position: "center_left"
-    state: "running_away_coins_in_mouth"
+    state: "running_away"
     focus: "primary"
-  - name: "Robber_Short"
+  - name: "Cat The Short Robber"
     required: true
     position: "center_right"
     state: "chasing_with_knife"
     focus: "secondary"
     distinctive_feature: "sack_over_head_with_eye_holes"
-  - name: "Robber_Tall"
+  - name: "Fox The Tall Robber"
     required: true
     position: "right"
     state: "chasing_with_funnel_barrel_pistol"
@@ -28,11 +28,11 @@ objects:
     detail_level: "prominent"
   - name: "knife"
     required: true
-    position: "in_short_robber_hand"
+    position: "in_cat_the_short_robber_hand"
     detail_level: "minimal"
   - name: "funnel_barrel_pistol"
     required: true
-    position: "in_tall_robber_hand"
+    position: "in_fox_the_tall_robber_hand"
     detail_level: "minimal"
   - name: "night_road"
     required: true

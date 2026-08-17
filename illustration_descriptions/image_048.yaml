@@ -38,7 +38,7 @@ objects:
   - name: "road_to_town"
     required: true
     position: "foreground"
-    detail_level: "minimal"
+    detail_level: "minimal_daylight"
   - name: "hills"
     required: false
     position: "background"

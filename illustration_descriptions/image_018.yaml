@@ -8,12 +8,12 @@ characters:
     position: "center"
     state: "hanging_upside_down_tied_by_feet"
     focus: "primary"
-  - name: "Robber_Short"
+  - name: "Cat The Short Robber"
     required: true
     position: "bottom_left"
     state: "sitting_wringing_wet_tail"
     focus: "secondary"
-  - name: "Robber_Tall"
+  - name: "Fox The Tall Robber"
     required: true
     position: "bottom_right"
     state: "sitting_waiting_bored"
@@ -55,6 +55,8 @@ style:
   background_complexity: "minimal"
 
 consistency_checks:
+  - "Cat The Short Robber present with sack mask"
+  - "Fox The Tall Robber present with sack mask"
   - "buratino_nose_long_pointed_visible"
   - "buratino_wood_color_matches_all"
   - "buratino_inverted_nose_still_prominent"

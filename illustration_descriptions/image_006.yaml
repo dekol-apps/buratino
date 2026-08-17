@@ -46,6 +46,7 @@ style:
   background_complexity: "minimal"
 
 consistency_checks:
+  - "The painted fireplace background should match the image 006"
   - "chick_adorable_cute_design"
   - "chick_fluffy_appearance"
   - "egg_clear_in_basket"

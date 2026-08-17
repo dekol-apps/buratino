@@ -5,7 +5,7 @@ scene_title: "Down the Dark Underground Stairs"
 characters:
   - name: "Buratino"
     required: true
-    position: "top_left"
+    position: "bottom_left"
     state: "leading_the_way_down"
     focus: "primary"
   - name: "Malavina"
@@ -25,7 +25,7 @@ characters:
     focus: "secondary"
   - name: "Karlo"
     required: true
-    position: "bottom_right"
+    position: "top_right"
     state: "last_holding_the_candle"
     focus: "primary"
 

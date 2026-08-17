@@ -1,35 +1,34 @@
 image_id: "052"
 chapter: 27
-scene_title: "Karabas Rages at the Door Bearing Buratino's Portrait"
+scene_title: "Karabas Rages at the Secret Door"
 
 characters:
   - name: "Karabas_Barabas"
     required: true
     position: "center"
-    state: "pounding_the_door_with_fists_and_heels"
+    state: "pounding_the_secret_door_with_fists_and_heels"
     focus: "primary"
-  - name: "Early_Police"
-    required: false
-    position: "background_right"
-    state: "standing_by_uselessly"
-    focus: "background"
 
 objects:
   - name: "secret_door"
     required: true
     position: "center"
     detail_level: "prominent"
+  - name: "carved_faces_at_four_corners"
+    required: true
+    position: "on_door"
+    detail_level: "minimal"
   - name: "carved_long_nosed_dancing_figure"
     required: true
     position: "door_center"
     detail_level: "prominent"
-  - name: "dirty_bandages_on_floor"
+  - name: "removed_fireplace_canvas"
     required: true
-    position: "foreground"
+    position: "leaning_aside"
     detail_level: "minimal"
-  - name: "fireplace_canvas"
-    required: true
-    position: "leaning_against_wall"
+  - name: "cobwebs"
+    required: false
+    position: "around_door"
     detail_level: "minimal"
 
 colors:
@@ -37,8 +36,6 @@ colors:
   karabas_beard: "#000000"
   karabas_skin: "#FFD7A8"
   karabas_eyes: "#8B0000"
-  police_uniform: "#1C3A5E"
-  bandage_white: "#FFFFFF"
   room_interior: "#8B6F47"
   karabas_coat: "#1A1A1A"
   karabas_coat_lining: "#8B0000"
@@ -56,8 +53,8 @@ style:
 consistency_checks:
   - "karabas_beard_reaches_floor"
   - "karabas_height_double_buratino"
-  - "door_design_identical_to_image_049"
-  - "carved_buratino_figure_clearly_visible_on_the_door"
+  - "background_design_identical_to_image_049"
+  - "carved_buratino_figure_clearly_visible_on_the_wooden_door"
   - "karabas_furious_but_stylized_not_grotesque"
   - "empty_closet_only_bandages_and_canvas_left"
   - "karabas_tall_black_top_hat_always_worn"
@@ -73,15 +70,13 @@ mood:
   - "comic_defeat"
 
 must_include:
-  - "The same secret door as image 049, with Buratino's carved portrait"
+  - "The same torn canvas and secret door as image 049"
   - "Karabas pounding it with fists and heels, furious"
   - "Empty closet: only dirty bandages and the fireplace canvas left"
   - "Minimal interior, flat colors"
 
 must_exclude:
   - "different door design"
-  - "broken door"
-  - "grotesque villain rendering"
   - "photorealistic rendering"
   - "complex backgrounds"
   - "3D elements"

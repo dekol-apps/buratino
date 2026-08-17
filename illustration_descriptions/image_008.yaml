@@ -35,6 +35,11 @@ colors:
   book_color: "#DAA520"
   tent_background: "#FFB6C1"
   flags_varied: "#FF0000,#00FF00,#0000FF"
+  buratino_hair: "#DAA520"
+  buratino_collar: "#FFFFFF"
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
 
 style:
   technique: "2d_anime_minimalist"
@@ -49,6 +54,11 @@ consistency_checks:
   - "boys_anime_proportions"
   - "theater_tent_background_festive"
   - "temptation_moment_captured"
+  - "buratino_cap_white_with_red_stripes_and_white_pompom"
+  - "buratino_brown_paper_jacket_with_white_round_collar"
+  - "buratino_green_paper_shorts"
+  - "buratino_bare_jointed_wooden_arms_and_legs"
+  - "buratino_brown_shoes_only_footwear"
 
 mood:
   - "temptation"

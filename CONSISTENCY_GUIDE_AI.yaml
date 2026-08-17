@@ -42,14 +42,30 @@ art_style:
 color_palette:
   buratino_wood: "#D2B48C"
   buratino_nose: "#D2B48C"
+  buratino_hair: "#DAA520"
+  buratino_jacket: "#8B4513"      # brown, never red
+  buratino_collar: "#FFFFFF"
+  buratino_shorts: "#228B22"      # green, never blue
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
   karlo_nose: "#F0C8A0"   # normal skin tone - only Josepi has a red nose
   josepi_nose: "#FF0000"
   karlo_hair: "#CCCCCC"
   karlo_clothes: "#6B4423"
+  karlo_coat: "#6B4423"
+  karlo_trousers: "#556B2F"
+  karlo_hat: "#6B4423"
+  karlo_boots: "#4A3520"
   malavina_hair: "#4169E1"
   karabas_beard: "#000000"
   karabas_eyes: "#8B0000"
   karabas_skin: "#FFD7A8"
+  karabas_hat: "#000000"          # tall top hat, always worn
+  karabas_coat: "#1A1A1A"         # black outside, never brown or blue
+  karabas_coat_lining: "#8B0000"
+  karabas_belt: "#8B4513"
+  karabas_buckle: "#FFD700"
   basilio_eyes_blind: "#808080"
   artemon_fur: "#FFFAF0"
   gold_coins: "#FFD700"
@@ -59,9 +75,14 @@ color_palette:
   # Recurring scene colors (images 013-060) - reuse these exact values
   malavina_dress: "#87CEEB"
   pierrot_costume: "#FFFFFF"
+  pierrot_skullcap: "#000000"
+  pierrot_pompoms: "#000000"
+  pierrot_shoes: "#000000"
   alisa_fur: "#CC5500"
   basilio_fur: "#8B7355"
   duremar_coat: "#556B2F"
+  duremar_hat: "#556B2F"
+  duremar_boots: "#3B2F1E"
   rooster_feathers: "#B22222"
   rooster_comb: "#FF0000"
   mole_fur: "#4A4A4A"
@@ -119,7 +140,18 @@ distinctive_features:
     - feature: "green_paper_shorts"
       color: "#228B22"
       visibility: "when_clothed"
-  
+
+    - feature: "white_cap_with_red_stripes_and_white_pompom"
+      visibility: "always"
+      note: "long conical nightcap; stripe colour never changes"
+
+    - feature: "round_white_collar_on_the_jacket"
+      visibility: "when_clothed"
+
+    - feature: "brown_shoes"
+      color: "#8B5A2B"
+      visibility: "when_shod"
+
   karlo:
     - feature: "normal_nose"
       color: "#F0C8A0"
@@ -133,7 +165,10 @@ distinctive_features:
     - feature: "broken_glasses"
       visibility: "sometimes"
       detail: "held_together_with_thread"
-  
+
+    - feature: "long_patched_brown_coat_olive_trousers_brown_wide_brim_hat"
+      visibility: "always"
+
   karabas:
     - feature: "long_beard"
       visibility: "always_prominent"
@@ -148,7 +183,41 @@ distinctive_features:
     - feature: "many_visible_teeth"
       visibility: "always"
       threatening_style: "anime"
-  
+
+    - feature: "tall_black_top_hat"
+      color: "#000000"
+      visibility: "always"
+
+    - feature: "long_black_coat_with_dark_red_lining"
+      color: "#1A1A1A"
+      lining: "#8B0000"
+      visibility: "always"
+      note: "never brown, never blue"
+
+  pierrot:
+    - feature: "black_skullcap"
+      color: "#000000"
+      visibility: "always"
+
+    - feature: "white_ruffled_collar"
+      visibility: "always"
+
+    - feature: "three_black_pompom_buttons"
+      color: "#000000"
+      visibility: "always"
+
+  duremar:
+    - feature: "tattered_moss_green_long_coat"
+      color: "#556B2F"
+      visibility: "always"
+
+    - feature: "floppy_pointed_moss_green_hat"
+      color: "#556B2F"
+      visibility: "always"
+
+    - feature: "long_thin_pointed_nose_wrinkled_face"
+      visibility: "always"
+
   malavina:
     - feature: "blue_hair"
       color: "#4169E1"

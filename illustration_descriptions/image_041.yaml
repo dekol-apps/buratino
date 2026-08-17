@@ -40,6 +40,13 @@ colors:
   ashes_grey: "#7D7D7D"
   grass_field: "#6B8E23"
   pine_foliage: "#2E8B57"
+  karabas_coat: "#1A1A1A"
+  karabas_coat_lining: "#8B0000"
+  karabas_hat: "#000000"
+  karabas_belt: "#8B4513"
+  karabas_buckle: "#FFD700"
+  duremar_hat: "#556B2F"
+  duremar_boots: "#3B2F1E"
 
 style:
   technique: "2d_anime_minimalist"
@@ -51,11 +58,18 @@ style:
 consistency_checks:
   - "karabas_beard_reaches_floor"
   - "karabas_height_double_buratino"
-  - "duremar_moss_green_coat_visible"
   - "small_footprints_visible_on_the_ground"
   - "karabas_beard_tucked_or_dragging_consistently"
   - "duremar_wrinkled_face_and_moss_green_coat"
   - "cave_hidden_not_noticed_by_them"
+  - "karabas_tall_black_top_hat_always_worn"
+  - "karabas_long_black_coat_with_dark_red_lining_never_brown_or_blue"
+  - "karabas_floor_length_black_beard"
+  - "karabas_wide_leather_belt_with_gold_buckle"
+  - "duremar_moss_green_tattered_long_coat"
+  - "duremar_moss_green_floppy_pointed_hat"
+  - "duremar_long_thin_nose_and_wrinkled_face"
+  - "duremar_thin_stooped_shorter_than_karabas"
   - "line_weight_consistent_with_all_60"
   - "character_proportions_match_reference"
 

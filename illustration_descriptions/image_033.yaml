@@ -46,6 +46,9 @@ colors:
   pierrot_costume: "#FFFFFF"
   artemon_fur: "#FFFAF0"
   grass_field: "#6B8E23"
+  pierrot_skullcap: "#000000"
+  pierrot_pompoms: "#000000"
+  pierrot_shoes: "#000000"
 
 style:
   technique: "2d_anime_minimalist"
@@ -58,11 +61,15 @@ consistency_checks:
   - "frog_green_bulging_eyes"
   - "malavina_hair_blue_exact_4169E1"
   - "malavina_taller_than_buratino"
-  - "pierrot_white_costume_long_sleeves"
   - "pierrot_face_white_powdered"
   - "artemon_fluffy_poodle_cream_color"
   - "malavina_face_pale_but_blue_hair_unchanged"
   - "cocoa_stain_visible_on_dress"
+  - "pierrot_white_loose_costume_with_long_sleeves"
+  - "pierrot_white_ruffled_collar"
+  - "pierrot_three_large_black_pompom_buttons_down_the_front"
+  - "pierrot_black_skullcap_over_white_powdered_face"
+  - "pierrot_black_shoes"
   - "line_weight_consistent_with_all_60"
   - "character_proportions_match_reference"
 

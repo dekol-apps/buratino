@@ -24,6 +24,11 @@ colors:
   buratino_jacket: "#8B4513"
   buratino_shorts: "#228B22"
   plain_background: "#F5F5DC"
+  buratino_hair: "#DAA520"
+  buratino_collar: "#FFFFFF"
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
 
 style:
   technique: "2d_anime_minimalist"
@@ -35,11 +40,15 @@ style:
 consistency_checks:
   - "buratino_nose_long_pointed_visible"
   - "buratino_wood_color_matches_all"
-  - "buratino_paper_clothes_brown_jacket_green_shorts"
   - "buratino_nose_long_pointed_and_prominent"
   - "buratino_design_identical_to_image_001_reference"
   - "single_character_centered_composition"
   - "background_intentionally_empty"
+  - "buratino_cap_white_with_red_stripes_and_white_pompom"
+  - "buratino_brown_paper_jacket_with_white_round_collar"
+  - "buratino_green_paper_shorts"
+  - "buratino_bare_jointed_wooden_arms_and_legs"
+  - "buratino_brown_shoes_only_footwear"
   - "line_weight_consistent_with_all_60"
   - "character_proportions_match_reference"
 

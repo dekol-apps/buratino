@@ -40,6 +40,11 @@ colors:
   police_uniform: "#1C3A5E"
   bandage_white: "#FFFFFF"
   room_interior: "#8B6F47"
+  karabas_coat: "#1A1A1A"
+  karabas_coat_lining: "#8B0000"
+  karabas_hat: "#000000"
+  karabas_belt: "#8B4513"
+  karabas_buckle: "#FFD700"
 
 style:
   technique: "2d_anime_minimalist"
@@ -55,6 +60,10 @@ consistency_checks:
   - "carved_buratino_figure_clearly_visible_on_the_door"
   - "karabas_furious_but_stylized_not_grotesque"
   - "empty_closet_only_bandages_and_canvas_left"
+  - "karabas_tall_black_top_hat_always_worn"
+  - "karabas_long_black_coat_with_dark_red_lining_never_brown_or_blue"
+  - "karabas_floor_length_black_beard"
+  - "karabas_wide_leather_belt_with_gold_buckle"
   - "line_weight_consistent_with_all_60"
   - "character_proportions_match_reference"
 

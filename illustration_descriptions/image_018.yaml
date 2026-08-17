@@ -41,6 +41,11 @@ colors:
   oak_foliage: "#2E8B57"
   dawn_sky: "#FFDAB9"
   sack_masks: "#C2B280"
+  buratino_hair: "#DAA520"
+  buratino_collar: "#FFFFFF"
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
 
 style:
   technique: "2d_anime_minimalist"
@@ -52,11 +57,15 @@ style:
 consistency_checks:
   - "buratino_nose_long_pointed_visible"
   - "buratino_wood_color_matches_all"
-  - "buratino_paper_clothes_brown_jacket_green_shorts"
   - "buratino_inverted_nose_still_prominent"
   - "rope_clearly_tied_at_both_feet"
   - "robbers_seated_below_bored"
   - "dawn_light_warm_not_dark"
+  - "buratino_cap_white_with_red_stripes_and_white_pompom"
+  - "buratino_brown_paper_jacket_with_white_round_collar"
+  - "buratino_green_paper_shorts"
+  - "buratino_bare_jointed_wooden_arms_and_legs"
+  - "buratino_brown_shoes_only_footwear"
   - "line_weight_consistent_with_all_60"
   - "character_proportions_match_reference"
 

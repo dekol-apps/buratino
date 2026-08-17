@@ -29,30 +29,51 @@ characters:
         arms: "thin_wooden_visible"
         legs: "thin_wooden_visible"
       
+      hair:
+        color: "#DAA520"
+        style: "short_carved_blond_tuft_under_cap"
+
       clothing:
         jacket:
           color: "#8B4513"
           material: "paper"
-          style: "simple_flat"
+          style: "short_sleeved_with_round_white_collar"
+          collar_color: "#FFFFFF"
         shorts:
           color: "#228B22"
           material: "paper"
-          style: "simple_flat"
-        shoes: "leather_scraps"
-        cap: "knitted_with_tassels"
-    
+          style: "simple_flat_knee_length"
+        shoes:
+          color: "#8B5A2B"
+          style: "simple_brown_shoes"
+        cap:
+          shape: "long_conical_nightcap"
+          base_color: "#FFFFFF"
+          stripe_color: "#FF0000"
+          pompom: "white_at_the_tip"
+
+    prompt_sentence: >-
+      Buratino, a wooden marionette boy with a very long pointed light tan
+      wooden nose (#D2B48C), bare jointed wooden arms and legs, a short blond
+      carved hair tuft (#DAA520), a long conical white cap with red stripes and
+      a white pompom, a brown paper jacket (#8B4513) with a round white collar,
+      green paper shorts (#228B22) and simple brown shoes (#8B5A2B)
+
     consistency_requirements:
       - "nose_always_visible"
       - "nose_color_consistent"
       - "limbs_visible_through_clothes"
       - "proportions_match_all_images"
       - "wood_color_exact_match"
+      - "cap_white_with_red_stripes_and_white_pompom"
+      - "jacket_brown_with_white_round_collar_never_red"
+      - "shorts_green_never_blue"
+      - "shoes_brown"
 
   karlo:
     type: "human_old_man"
     appears_in: "chapters_1_5_occasional_later"
     age: "very_old"
-    nickname: "Red_Nose"
     
     appearance:
       face:
@@ -80,15 +101,32 @@ characters:
         condition: "broken_held_with_thread"
       
       clothing:
-        color: "#6B4423"
+        coat:
+          color: "#6B4423"
+          style: "long_worn_patched"
+        trousers:
+          color: "#556B2F"
+        hat:
+          color: "#6B4423"
+          style: "soft_brown_wide_brim"
+        boots:
+          color: "#4A3520"
         condition: "poor_ragged_worn"
-      
+
       proportions: "old_man_anime"
-    
+
+    prompt_sentence: >-
+      Papa Karlo, a very old kind organ grinder with grey-white hair and a full
+      grey-white beard (#CCCCCC), an ordinary skin-toned rounded nose (#F0C8A0,
+      never red), a long worn patched brown coat (#6B4423), olive green trousers
+      (#556B2F), a soft brown wide-brim hat (#6B4423) and dark brown boots
+
     consistency_requirements:
       - "nose_normal_skin_tone_never_red"
       - "very_old_appearance_maintained"
       - "glasses_broken_if_present"
+      - "long_worn_brown_coat_with_patches"
+      - "olive_green_trousers_and_brown_wide_brim_hat"
 
   karabas_barabas:
     type: "human_villain"
@@ -122,16 +160,38 @@ characters:
       costume:
         style: "theater_proprietor"
         detail_level: "not_overly_detailed"
-      
+        hat:
+          shape: "tall_top_hat"
+          color: "#000000"
+        coat:
+          color: "#1A1A1A"
+          lining_color: "#8B0000"
+          style: "long_floor_sweeping"
+          note: "never brown, never blue, never red on the outside"
+        belt:
+          color: "#8B4513"
+          buckle_color: "#FFD700"
+        boots:
+          color: "#1A1A1A"
+
       skin:
         color: "#FFD7A8"
-    
+
+    prompt_sentence: >-
+      Karabas Barabas, a huge menacing theatre owner with a floor-length thick
+      black beard (#000000), large dark red eyes, tan skin (#FFD7A8), a tall
+      black top hat, a long black coat (#1A1A1A) with a dark red lining
+      (#8B0000), a wide brown leather belt with a gold buckle and black boots
+
     consistency_requirements:
       - "beard_always_prominent"
       - "beard_length_floor_level"
       - "beard_color_black"
       - "menacing_but_not_grotesque"
       - "size_larger_than_other_characters"
+      - "tall_black_top_hat_always_worn"
+      - "coat_black_with_dark_red_lining_never_brown_or_blue"
+      - "belt_brown_with_gold_buckle"
 
   malavina:
     type: "human_girl"
@@ -248,21 +308,42 @@ characters:
   pierrot:
     type: "puppet"
     appears_in: "chapters_7_onwards"
-    
+
     appearance:
-      costume: "white"
+      costume:
+        color: "#FFFFFF"
+        style: "loose_white_tunic_and_trousers"
+        collar: "white_ruffled_round"
+        buttons:
+          count: 3
+          shape: "large_pompoms"
+          color: "#000000"
+      headwear:
+        item: "black_skullcap"
+        color: "#000000"
+      shoes:
+        color: "#000000"
       face:
         bedak: "white_powder"
         expression: "sad_gentle_sensitive"
         shape: "round"
-      
+
       sleeves: "long"
       proportions: "puppet_anime"
-    
+
+    prompt_sentence: >-
+      Pierrot, a sad puppet poet with a white powdered round face, a black
+      skullcap, a loose white costume (#FFFFFF) with long sleeves, a white
+      ruffled round collar, three large black pompom buttons down the front and
+      black shoes
+
     consistency_requirements:
       - "white_costume_consistent"
       - "sad_gentle_expression"
       - "puppet_proportions_matched"
+      - "black_skullcap_always_present"
+      - "white_ruffled_collar_always_present"
+      - "three_black_pompom_buttons"
 
   harlequin:
     type: "puppet"
@@ -478,16 +559,29 @@ characters:
 
     appearance:
       face: "wrinkled_like_morel_mushroom"
+      nose: "long_thin_pointed"
       build: "thin_stooped"
       coat:
         color: "#556B2F"
-        condition: "shabby_soaked"
-      accessories: ["tweezers_and_hooks_on_belt", "leech_can", "net"]
+        condition: "shabby_soaked_tattered_hem"
+      hat:
+        color: "#556B2F"
+        style: "floppy_pointed"
+      boots:
+        color: "#3B2F1E"
+      accessories: ["tweezers_and_hooks_on_belt", "tin_leech_can", "long_handled_net"]
       expression: "cunning_servile"
+
+    prompt_sentence: >-
+      Duremar the leech seller, a thin stooped man with a wrinkled face and a
+      long thin pointed nose, a tattered moss green long coat (#556B2F), a
+      floppy pointed moss green hat, dark brown boots, carrying a tin leech can
+      and a long-handled net, always shorter than Karabas
 
     consistency_requirements:
       - "moss_green_coat_consistent"
-      - "wrinkled_face_consistent"
+      - "moss_green_floppy_pointed_hat"
+      - "wrinkled_face_and_long_thin_nose"
       - "always_shorter_than_karabas"
 
   robbers:

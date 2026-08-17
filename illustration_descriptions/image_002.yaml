@@ -30,6 +30,11 @@ colors:
   karlo_hair: "#CCCCCC"
   karlo_clothes: "#6B4423"
   wooden_log: "#D2B48C"
+  karlo_coat: "#6B4423"
+  karlo_trousers: "#556B2F"
+  karlo_hat: "#6B4423"
+  karlo_nose: "#F0C8A0"
+  karlo_boots: "#4A3520"
 
 style:
   technique: "2d_anime_minimalist"
@@ -44,6 +49,10 @@ consistency_checks:
   - "wooden_log_in_transfer"
   - "line_weight_consistent"
   - "anime_proportions_maintained"
+  - "karlo_long_worn_brown_coat_with_patches"
+  - "karlo_olive_green_trousers_and_brown_wide_brim_hat"
+  - "karlo_full_grey_white_beard_and_hair"
+  - "karlo_nose_normal_skin_tone_never_red"
 
 mood:
   - "relief"

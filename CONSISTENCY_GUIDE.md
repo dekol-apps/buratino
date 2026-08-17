@@ -18,15 +18,19 @@ All 60 illustrations must maintain a unified visual identity to ensure the book 
 - **Limbs:** Thin wooden arms and legs (visible through clothing)
 - **Color:** Natural wood brown/tan color for wooden parts
 - **Proportions:** Small head, thin body, long thin limbs (consistent anime puppet style)
-- **Clothing:** Brown paper jacket, green paper shorts (when wearing clothes)
+- **Hair:** Short blond carved tuft (#DAA520) showing under the cap
+- **Cap:** Long conical WHITE cap with RED stripes and a white pompom at the tip (never a different stripe colour)
+- **Clothing:** Brown paper jacket (#8B4513) with a round WHITE collar, green paper shorts (#228B22)
+  - The jacket is never red, the shorts are never blue
   - Simple flat colors (NOT detailed/realistic)
   - Paper-like appearance (simple, not complex)
+- **Shoes:** Simple brown shoes (#8B5A2B)
 
 #### Karlo (Papa - Old Man)
 - **Face:** Very old, weathered, with white/gray hair and beard
 - **Features:** Kindly expression, wrinkled face, old eyes
-- **Nose:** Normal skin tone, rounded (NOT red - the red nose belongs to Josepi)
-- **Clothing:** Poor, ragged clothes, simple and worn
+- **Nose:** Normal skin tone (#F0C8A0), rounded (NOT red - the red nose belongs to Josepi)
+- **Clothing:** Long worn patched brown coat (#6B4423), olive green trousers (#556B2F), soft brown wide-brim hat, dark brown boots
 - **Glasses:** Broken glasses held together with thread (when present)
 - **Proportions:** Old man anime proportions
 
@@ -35,7 +39,9 @@ All 60 illustrations must maintain a unified visual identity to ensure the book 
 - **Eyes:** Bulging, menacing but stylized (not realistic/grotesque)
 - **Mouth:** Wide with many visible teeth (threatening but anime-style)
 - **Build:** Large, imposing body
-- **Costume:** Theater proprietor clothing (theatrical but not overly detailed)
+- **Hat:** Tall BLACK top hat, always worn
+- **Costume:** Long BLACK coat (#1A1A1A) with a dark red lining (#8B0000), wide brown leather belt with a gold buckle, black boots
+  - The coat is never brown and never blue
 - **Proportions:** Large/tall compared to other characters
 
 #### Malavina (Blue-Haired Girl - IMPORTANT)
@@ -96,7 +102,7 @@ All 60 illustrations must maintain a unified visual identity to ensure the book 
 
 #### Authority & Villain Characters
 - **Polisi Bulldog:** Bulldog dogs, aggressive appearance, police uniforms, menacing expression, large build
-- **Duremar (Leech Catcher):** Human-like, possibly suspicious appearance, merchant/trader look
+- **Duremar (Leech Catcher):** Thin, stooped, wrinkled face with a long thin pointed nose, tattered moss green long coat (#556B2F), floppy pointed moss green hat, dark brown boots, tin leech can and long-handled net; always shorter than Karabas
 - **Chef/Koki:** Human, bald head, tall white chef's hat, cooking utensils, friendly but professional
 - **Gubernur Rubah (Fox Governor):** Fox features (possibly Alisa as governor), authority appearance, fat/plump
 - **Sapi (Ox):** Large bovine, emaciated appearance, bones showing, tired expression
@@ -134,9 +140,12 @@ All 60 illustrations must maintain a unified visual identity to ensure the book 
 **Primary Character Colors:**
 - Buratino's wood: Warm tan/brown (#D2B48C or similar)
 - Buratino's nose: Same wood color (long and pointed)
-- Paper clothes: Brown jacket, green shorts (same color in ALL images)
-- Karlo: Skin tone, white/gray hair, brown worn clothes
-- Karabas: Skin tone, black/dark beard, theatrical costume colors
+- Paper clothes: Brown jacket (#8B4513) with white collar, green shorts (#228B22) — same colors in ALL images
+- Buratino's cap: white with red stripes, white pompom
+- Karlo: Skin tone, white/gray hair, brown patched coat (#6B4423), olive trousers (#556B2F), brown hat
+- Karabas: Skin tone, black beard, black top hat, black coat (#1A1A1A) with dark red lining (#8B0000)
+- Pierrot: White costume, white ruffled collar, three black pompom buttons, black skullcap, black shoes
+- Duremar: Moss green coat and floppy pointed hat (#556B2F)
 
 **Background/Scene Colors:**
 - Keep warm, earthy, whimsical tones
@@ -189,6 +198,10 @@ Avoid: Realistic rendering, complex details, photorealism, Western comic style, 
 ✓ Long wooden nose (ALWAYS visible)
 ✓ Thin wooden limbs (visible)
 ✓ Wooden/tan color body
+✓ White cap with red stripes and a white pompom
+✓ Brown jacket with a round white collar (never red)
+✓ Green shorts (never blue)
+✓ Brown shoes
 ✓ Anime proportions
 ✓ Small, expressive eyes
 ✓ Simple features (not detailed)
@@ -198,7 +211,7 @@ Avoid: Realistic rendering, complex details, photorealism, Western comic style, 
 ✓ White/gray hair and beard
 ✓ Normal skin-tone nose (never red)
 ✓ Kind, tired expression
-✓ Poor, worn clothing
+✓ Long patched brown coat, olive green trousers, brown wide-brim hat
 ✓ Broken glasses (if shown)
 
 #### Malavina (Important - when present)
@@ -216,7 +229,9 @@ Avoid: Realistic rendering, complex details, photorealism, Western comic style, 
 ✓ Bulging eyes (menacing but stylized)
 ✓ Many visible teeth
 ✓ Large, imposing build
-✓ Theatrical clothing
+✓ Tall black top hat (always)
+✓ Long black coat with dark red lining (never brown or blue)
+✓ Wide brown belt with a gold buckle
 ✓ Threatening but not grotesque
 
 ### Important Supporting Characters (Maintain When Present)
@@ -244,11 +259,13 @@ Avoid: Realistic rendering, complex details, photorealism, Western comic style, 
 ✓ Lean body
 
 #### Pierrot (Puppet - when present)
-✓ White costume
+✓ Loose white costume with long sleeves
+✓ White ruffled round collar
+✓ Three large black pompom buttons
+✓ Black skullcap over a white powdered face
+✓ Black shoes
 ✓ Sad/gentle expression
-✓ Round face
 ✓ Puppet-like proportions
-✓ Soft features
 
 #### Harlequin (Puppet - when present)
 ✓ Checkered/diamond pattern costume (colorful)
@@ -315,7 +332,10 @@ For each image generation, verify:
 - [ ] Basilio's eyes show BLINDNESS (when present)
 - [ ] Artemon is fluffy poodle (when present)
 - [ ] All animal characters maintain consistent features across images
-- [ ] Pierrot's white costume is consistent
+- [ ] Pierrot's white costume, ruffled collar, three black pompoms and black skullcap are consistent
+- [ ] Buratino's cap (white with red stripes), brown jacket and green shorts are consistent
+- [ ] Karabas' black top hat and black coat with dark red lining are consistent
+- [ ] Duremar's moss green coat and floppy pointed hat are consistent
 - [ ] Harlequin's checkered costume is consistent
 - [ ] Tortilla maintains turtle/ancient appearance (when present)
 

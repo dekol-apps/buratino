@@ -26,6 +26,13 @@ colors:
   canvas_paint: "#FFD700"
   canvas_aged: "#CDAA7D"
   wall: "#8B7355"
+  buratino_hair: "#DAA520"
+  buratino_jacket: "#8B4513"
+  buratino_collar: "#FFFFFF"
+  buratino_shorts: "#228B22"
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
 
 style:
   technique: "2d_anime_minimalist"
@@ -40,6 +47,11 @@ consistency_checks:
   - "painted_fireplace_visible"
   - "hole_in_canvas_clear"
   - "magical_realism_element"
+  - "buratino_cap_white_with_red_stripes_and_white_pompom"
+  - "buratino_brown_paper_jacket_with_white_round_collar"
+  - "buratino_green_paper_shorts"
+  - "buratino_bare_jointed_wooden_arms_and_legs"
+  - "buratino_brown_shoes_only_footwear"
 
 mood:
   - "hunger"

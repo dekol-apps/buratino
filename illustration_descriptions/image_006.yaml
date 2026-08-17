@@ -30,6 +30,13 @@ colors:
   chick_color: "#FFD700"
   egg_brown: "#8B6914"
   basket_brown: "#654321"
+  buratino_hair: "#DAA520"
+  buratino_jacket: "#8B4513"
+  buratino_collar: "#FFFFFF"
+  buratino_shorts: "#228B22"
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
 
 style:
   technique: "2d_anime_minimalist"
@@ -44,6 +51,11 @@ consistency_checks:
   - "egg_clear_in_basket"
   - "buratino_expression_joy"
   - "sweet_magical_moment"
+  - "buratino_cap_white_with_red_stripes_and_white_pompom"
+  - "buratino_brown_paper_jacket_with_white_round_collar"
+  - "buratino_green_paper_shorts"
+  - "buratino_bare_jointed_wooden_arms_and_legs"
+  - "buratino_brown_shoes_only_footwear"
 
 mood:
   - "discovery"

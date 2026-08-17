@@ -6,17 +6,22 @@
 ## 🎯 MUST BE IN EVERY IMAGE (or almost)
 
 ### BURATINO
-- **Nose:** LONG, pointed, wooden, tan/brown color
-- **Body:** Thin, gangly wooden limbs
-- **Clothes:** Brown paper jacket, green paper shorts
+- **Nose:** LONG, pointed, wooden, tan (#D2B48C)
+- **Body:** Thin, gangly, bare jointed wooden arms and legs
+- **Hair:** Short blond carved tuft (#DAA520)
+- **Cap:** Long conical WHITE cap with RED stripes and a white pompom
+- **Jacket:** Brown paper (#8B4513), short sleeves, round WHITE collar - never red
+- **Shorts:** Green paper (#228B22) - never blue
+- **Shoes:** Brown (#8B5A2B)
 - **Proportions:** Small character (base reference height)
 - **Style:** Anime puppet
 - **Appear in:** Most images
 
 ### KARLO (Papa)
-- **Nose:** RED (his nickname!)
-- **Hair:** White/gray, old man
-- **Clothes:** Poor, ragged, worn
+- **Nose:** Normal skin tone (#F0C8A0) - NOT red (that is Josepi)
+- **Hair/Beard:** Full white-gray (#CCCCCC), old man
+- **Coat:** Long worn patched brown (#6B4423)
+- **Trousers:** Olive green (#556B2F); **Hat:** brown soft wide-brim; **Boots:** dark brown
 - **Glasses:** Broken, held together with thread
 - **Expression:** Kind, tired, old
 - **Appear in:** Chapters 1-5, occasional later
@@ -37,8 +42,10 @@
 - **Beard:** EXTREMELY LONG (reaches floor!)
 - **Eyes:** Bulging, menacing
 - **Teeth:** Many visible, threatening
-- **Build:** Large, imposing
-- **Costume:** Theatrical proprietor
+- **Build:** Large, imposing (2x Buratino)
+- **Hat:** Tall BLACK top hat, always worn
+- **Coat:** Long BLACK coat (#1A1A1A) with dark red lining (#8B0000) - never brown, never blue
+- **Belt:** Wide brown leather with gold buckle
 - **Appear in:** Chapters 7-8, again later
 
 ### ARTEMON (Poodle Dog)
@@ -53,8 +60,11 @@
 ## 🎭 PUPPET THEATER CAST
 
 ### PIERROT
-- **Costume:** White, long sleeves
-- **Face:** Round, pale (bedak powder)
+- **Costume:** Loose WHITE tunic and trousers, long sleeves
+- **Collar:** White ruffled round collar
+- **Buttons:** THREE large black pompoms down the front
+- **Head:** Black skullcap over a white powdered round face
+- **Shoes:** Black
 - **Expression:** Sad, gentle, sensitive
 - **Proportions:** Puppet-like, anime
 - **Appear in:** Theater scenes
@@ -216,9 +226,12 @@
 - **Size:** Human-sized
 
 ### DUREMAR (Leech Catcher)
-- **Appearance:** Human-like merchant
-- **Features:** Suspicious, trader-like
-- **Expression:** Cunning
+- **Build:** Thin, stooped, always shorter than Karabas
+- **Face:** Wrinkled, long thin pointed nose
+- **Coat:** Tattered moss green long coat (#556B2F)
+- **Hat:** Floppy pointed moss green; **Boots:** dark brown
+- **Props:** Tin leech can, long-handled net
+- **Expression:** Cunning, servile
 - **Size:** Human-sized
 
 ---

@@ -33,6 +33,13 @@ colors:
   stage_floor: "#8B4513"
   curtains: "#8B0000"
   lights: "#FFD700"
+  buratino_hair: "#DAA520"
+  buratino_jacket: "#8B4513"
+  buratino_collar: "#FFFFFF"
+  buratino_shorts: "#228B22"
+  buratino_cap_white: "#FFFFFF"
+  buratino_cap_stripes: "#FF0000"
+  buratino_shoes: "#8B5A2B"
 
 style:
   technique: "2d_anime_minimalist"
@@ -47,6 +54,11 @@ consistency_checks:
   - "prompter_box_clearly_visible"
   - "stage_theater_setting"
   - "motion_and_energy_captured"
+  - "buratino_cap_white_with_red_stripes_and_white_pompom"
+  - "buratino_brown_paper_jacket_with_white_round_collar"
+  - "buratino_green_paper_shorts"
+  - "buratino_bare_jointed_wooden_arms_and_legs"
+  - "buratino_brown_shoes_only_footwear"
 
 mood:
   - "joy"

@@ -1,5 +1,5 @@
 services:
-  angular:
+  buratino:
     build:
       context: ./
       dockerfile: Dockerfile

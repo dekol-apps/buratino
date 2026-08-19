@@ -8,7 +8,7 @@ characters:
     position: "background_right"
     state: "instructing"
     focus: "secondary"
-  - name: "Buratino"
+  - name: "Carved wooden log with Buratino's head, hands, and legs"
     required: true
     position: "center"
     state: "standing_wobbly"
@@ -26,12 +26,6 @@ colors:
   floor: "#8B4513"
   background: "#A9A9A9"
   buratino_hair: "#DAA520"
-  buratino_jacket: "#8B4513"
-  buratino_collar: "#FFFFFF"
-  buratino_shorts: "#228B22"
-  buratino_cap_white: "#FFFFFF"
-  buratino_cap_stripes: "#FF0000"
-  buratino_shoes: "#8B5A2B"
   karlo_coat: "#6B4423"
   karlo_trousers: "#556B2F"
   karlo_hat: "#6B4423"
@@ -44,7 +38,7 @@ style:
   line_weight: "consistent"
   shading: "flat"
   detail_level: "low"
-  background_complexity: "minimal"
+  background_complexity: "very minimal"
 
 consistency_checks:
   - "buratino_thin_wooden_legs_prominent"
@@ -52,11 +46,6 @@ consistency_checks:
   - "buratino_long_nose_visible"
   - "karlo_instructing_pose"
   - "first_steps_moment"
-  - "buratino_cap_white_with_red_stripes_and_white_pompom"
-  - "buratino_brown_paper_jacket_with_white_round_collar"
-  - "buratino_green_paper_shorts"
-  - "buratino_bare_jointed_wooden_arms_and_legs"
-  - "buratino_brown_shoes_only_footwear"
   - "karlo_long_worn_brown_coat_with_patches"
   - "karlo_olive_green_trousers_and_brown_wide_brim_hat"
   - "karlo_full_grey_white_beard_and_hair"
@@ -69,7 +58,7 @@ mood:
   - "accomplishment"
 
 must_include:
-  - "Buratino's thin wooden legs clearly visible"
+  - "Buratino's thin wooden leg starting to walk"
   - "Wobbly, unsteady standing posture"
   - "Karlo nearby instructing/watching"
   - "First-time walking moment"

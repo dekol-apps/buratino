@@ -8,7 +8,7 @@ characters:
     position: "center_left"
     state: "carving_buratino"
     focus: "primary"
-  - name: "Buratino"
+  - name: "Wooden log with Buratino's head"
     required: true
     position: "center"
     state: "being_carved_laughing"
@@ -21,23 +21,18 @@ objects:
   - name: "workbench"
     required: false
     position: "background"
-  - name: "painted_fireplace"
-    required: false
-    position: "wall_background"
+  - name: "wooden_floor"
+    required: true
+    position: "ground"
 
 colors:
+  floor: "#8B4513"
+  background: "#A9A9A9"
   karlo_clothes: "#6B4423"
   karlo_hair: "#CCCCCC"
   buratino_wood: "#D2B48C"
   buratino_tongue: "#FF69B4"
-  workshop_background: "#8B6F47"
   buratino_hair: "#DAA520"
-  buratino_jacket: "#8B4513"
-  buratino_collar: "#FFFFFF"
-  buratino_shorts: "#228B22"
-  buratino_cap_white: "#FFFFFF"
-  buratino_cap_stripes: "#FF0000"
-  buratino_shoes: "#8B5A2B"
   karlo_coat: "#6B4423"
   karlo_trousers: "#556B2F"
   karlo_hat: "#6B4423"
@@ -49,20 +44,14 @@ style:
   line_weight: "consistent"
   shading: "flat"
   detail_level: "low"
-  background_complexity: "minimal"
+  background_complexity: "very minimal"
 
 consistency_checks:
   - "buratino_mouth_laughing_open"
   - "buratino_tongue_visible_pink"
-  - "buratino_wood_color_correct"
   - "karlo_aged_appearance"
   - "magical_whimsical_moment"
   - "line_weight_consistent"
-  - "buratino_cap_white_with_red_stripes_and_white_pompom"
-  - "buratino_brown_paper_jacket_with_white_round_collar"
-  - "buratino_green_paper_shorts"
-  - "buratino_bare_jointed_wooden_arms_and_legs"
-  - "buratino_brown_shoes_only_footwear"
   - "karlo_long_worn_brown_coat_with_patches"
   - "karlo_olive_green_trousers_and_brown_wide_brim_hat"
   - "karlo_full_grey_white_beard_and_hair"
@@ -78,7 +67,6 @@ must_include:
   - "Buratino's laughing mouth with sticking-out tongue"
   - "Karlo's hands actively carving"
   - "Puppet showing personality/life"
-  - "Half-finished puppet body"
   - "Karlo's concentrated expression"
 
 must_exclude:

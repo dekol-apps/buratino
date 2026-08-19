@@ -1,6 +1,6 @@
 image_id: "012"
 chapter: 9
-scene_title: "Buratino Shows Five Gold Coins"
+scene_title: "Buratino Shows Five Gold Coins To Alisa the Fox and Basilio the Cat"
 
 characters:
   - name: "Buratino"
@@ -8,10 +8,15 @@ characters:
     position: "center_left"
     state: "showing_coins"
     focus: "primary"
-  - name: "Karabas_Barabas"
+  - name: "Alisa_The_Fox"
     required: true
     position: "center_right"
-    state: "having_shown_mercy"
+    state: "looked_tempted_by_the_coins"
+    focus: "secondary"
+  - name: "Basilio_The_Cat"
+    required: true
+    position: "center_right"
+    state: "looked_tempted_by_the_coins"
     focus: "secondary"
 
 objects:
@@ -19,7 +24,7 @@ objects:
     required: true
     position: "in_hands_visible"
     detail_level: "prominent"
-  - name: "fireplace"
+  - name: "dirty_street_on_grass"
     required: false
     position: "background"
 
@@ -28,8 +33,8 @@ colors:
   coins_shine: "#FFFFE0"
   buratino_wood: "#D2B48C"
   buratino_clothes: "#8B4513,#228B22"
-  karabas_skin: "#FFD7A8"
-  karabas_beard: "#000000"
+  alisa_fur: "#CC5500"
+  basilio_fur: "#8B7355"
   buratino_hair: "#DAA520"
   buratino_jacket: "#8B4513"
   buratino_collar: "#FFFFFF"
@@ -37,11 +42,6 @@ colors:
   buratino_cap_white: "#FFFFFF"
   buratino_cap_stripes: "#FF0000"
   buratino_shoes: "#8B5A2B"
-  karabas_coat: "#1A1A1A"
-  karabas_coat_lining: "#8B0000"
-  karabas_hat: "#000000"
-  karabas_belt: "#8B4513"
-  karabas_buckle: "#FFD700"
 
 style:
   technique: "2d_anime_minimalist"
@@ -62,27 +62,22 @@ consistency_checks:
   - "buratino_green_paper_shorts"
   - "buratino_bare_jointed_wooden_arms_and_legs"
   - "buratino_brown_shoes_only_footwear"
-  - "karabas_tall_black_top_hat_always_worn"
-  - "karabas_long_black_coat_with_dark_red_lining_never_brown_or_blue"
-  - "karabas_floor_length_black_beard"
-  - "karabas_wide_leather_belt_with_gold_buckle"
+  - "alisa_limp_always_visible"
+  - "alisa_orange_fox_coloring"
+  - "basilio_blind_eyes_visible"
 
 mood:
-  - "gratitude"
-  - "relief"
-  - "joy"
-  - "hope"
-  - "fortune_changing"
+  - "proud"
+  - "tempting"
   - "warmth_despite_villain"
 
 must_include:
-  - "Five gold coins clearly visible and prominent - PRIMARY FOCUS"
+  - "Buratino showing off gold coins"
   - "Coins held by Buratino"
   - "Coins shining/glowing - emphasizing value and importance"
   - "Buratino's joyful, grateful expression"
-  - "Karabas showing merciful side"
-  - "Gesture of giving or exchange between them"
-  - "Simple theater kitchen setting"
+  - "Basilio the blind cat, peeping"
+  - "Brown road on the hill"
 
 must_exclude:
   - "overly realistic coin rendering"

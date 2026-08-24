@@ -1,85 +1,195 @@
 LICENSE
 
-This repository contains three distinct copyrightable elements, each
-governed by its own terms.
+This repository contains three distinct elements:
+
+1. the original literary work by Aleksey Nikolayevich Tolstoy;
+2. the Indonesian translation by Heri Rudini; and
+3. the illustrations and other original creative materials produced for
+   this project.
+
+Each element is subject to the terms described below.
+
 
 ─────────────────────────────────────────────────────────────
-PART 1 — ORIGINAL WORK (Public Domain)
+PART 1 — ORIGINAL WORK (PUBLIC DOMAIN)
 ─────────────────────────────────────────────────────────────
 
-Title:    Золотой ключик, или приключения Буратино
-          (The Golden Key, or the Adventures of Buratino)
-Author:   Aleksey Nikolayevich Tolstoy
-First publication: 1936 (Leningrad, USSR)
-Author died: 1945
+Title:
+    Золотой ключик, или приключения Буратино
+    (Zolotoy Klyuchik, Ili Priklyucheniya Buratino)
+    (The Golden Key, or the Adventures of Buratino)
 
-The original Russian text is in the public domain in jurisdictions
-that apply a "life of the author + 70 years" term or shorter
-(including the European Union, Russia, Indonesia, and the United
-States). Tolstoy died in 1945; copyright term expired in 2015.
+Author:
+    Aleksey Nikolayevich Tolstoy
 
-You may copy, redistribute, translate, adapt, and perform the
-original Russian text without permission.
+First publication:
+    1936, Leningrad, USSR
 
-Source: National Electronic Library (NEB)
-https://rusneb.ru/catalog/000199_000009_005312896/
+Author died:
+    1945
+
+The original Russian literary work was first published in 1936.
+Aleksey Nikolayevich Tolstoy died in 1945.
+
+The original work is treated in this project as being in the public
+domain in the jurisdictions relevant to its distribution, including
+Indonesia, based on the applicable copyright term and the date of the
+author's death.
+
+The public-domain status described in this section applies to the
+original work only. It does not apply to the Indonesian translation,
+illustrations, or other original creative contributions contained in
+this repository.
+
+The original Russian text may be copied, reproduced, translated,
+adapted, redistributed, and performed without permission, subject to
+the copyright laws applicable in the relevant jurisdiction.
+
+Source:
+    National Electronic Library (NEB)
+    https://rusneb.ru/catalog/000199_000009_005312896/
+
 
 ─────────────────────────────────────────────────────────────
-PART 2 — THIS INDONESIAN TRANSLATION (All Rights Reserved)
+PART 2 — INDONESIAN TRANSLATION
 ─────────────────────────────────────────────────────────────
 
-Title:           Kunci Emas, Atau Petualangan Buratino
-Translator:      Heri Rudini
-Work began:      2019
+Title:
+    Kunci Emas, atau Petualangan Buratino
 
-Copyright © 2019 Heri Rudini. All rights reserved.
+Original work:
+    Золотой ключик, или приключения Буратино
+    by Aleksey Nikolayevich Tolstoy
 
-This Indonesian translation is an independent creative work. The
-Indonesian-language expression — including word choice, sentence
-structure, idiomatic adaptations, name localizations, and any
-translator's notes — is the copyrighted work of Heri Rudini,
-separate from the underlying public-domain original.
+Translator:
+    Heri Rudini
 
-You are permitted, without prior written consent, to:
+Work began:
+    2019
 
-  • Read this work online at https://herirudini.github.io/buratino
-  • Hyperlink to the work from your own site
-  • Quote brief excerpts (≤ 200 words per quote, ≤ 500 words total)
-    for review, criticism, scholarship, journalism, or educational
-    use, provided that Heri Rudini is credited as the translator
+Copyright © 2019 Heri Rudini.
+All rights reserved in the original expression of this Indonesian
+translation, to the extent protected by applicable copyright law.
 
-You are NOT permitted, without prior written permission, to:
+This Indonesian translation is an independent creative work based on
+the public-domain original. Copyright in the translation covers the
+original Indonesian expression created by Heri Rudini, including
+creative word choices, sentence structures, idiomatic adaptations,
+localizations, and original translator's notes.
 
-  • Reproduce this translation in any medium, in whole or in part
-    (print, digital, audio, or otherwise)
-  • Redistribute the translation, whether modified or unmodified
-  • Create derivative translations into other languages
-  • Use this translation, in whole or in part, for commercial
-    purposes
-  • Remove or alter this copyright notice or any attribution
-    identifying Heri Rudini as the translator
+The copyright claimed in this section does not extend to the
+underlying public-domain work by Aleksey Nikolayevich Tolstoy.
+
+PERMITTED USE
+
+You may:
+
+  • Read the translation online at:
+    https://herirudini.github.io/buratino
+
+  • Link to or reference the online edition from your own website,
+    publication, or other work.
+
+  • Quote reasonable excerpts for purposes such as review, criticism,
+    scholarship, journalism, or education, subject to applicable law
+    and with appropriate attribution to Heri Rudini as translator.
+
+You may not, without prior written permission from Heri Rudini:
+
+  • Reproduce or redistribute the Indonesian translation in whole or
+    in substantial part, in print, digital, audio, or other forms.
+
+  • Publish, republish, or distribute the translation as a separate
+    edition or as part of another publication.
+
+  • Create and distribute a derivative translation based substantially
+    on this Indonesian translation.
+
+  • Use substantial portions of this translation for commercial
+    purposes.
+
+  • Remove or deliberately obscure attribution identifying Heri Rudini
+    as the translator.
+
+The restrictions in this section apply to the Indonesian translation
+and do not restrict rights in the underlying public-domain original.
 
 For permissions beyond those stated above, contact:
-  Heri Rudini <herirudini@live.com>
+
+    Heri Rudini
+    herirudini@live.com
 
 ─────────────────────────────────────────────────────────────
-PART 3 — ILLUSTRATIONS (All Rights Reserved)
+PART 3 — ILLUSTRATIONS AND ORIGINAL VISUAL MATERIAL
 ─────────────────────────────────────────────────────────────
 
-Illustrator/commissioner: Heri Rudini
-Created: 2026
+Illustrator / Creative Director:
+    Heri Rudini
 
-Copyright © 2026 Heri Rudini. All rights reserved.
+Created:
+    2026
 
-Every illustration in the ./illustration/ folder is an original work
-created for this project with AI image generation, directed by Heri
-Rudini from his own scene descriptions and character specifications
-(see ./illustration_descriptions/ and ./CHARACTERS.yaml). None of
-them is derived from, traced from, or copied from any third-party
-artwork.
+The illustrations in the ./illustration/ directory were created
+specifically for this project under the creative direction and
+substantial creative involvement of Heri Rudini.
 
-The permissions and restrictions stated in PART 2 apply to these
-illustrations on the same terms, with Heri Rudini credited as the
-author of the illustrations.
+The illustration workflow may include AI-assisted image generation
+as one of several production tools. AI-generated material is used as
+raw or intermediate visual material and is not necessarily used in
+its generated form.
+
+The final illustrations are individually selected, evaluated,
+edited, corrected, retouched, recomposed, and/or otherwise modified
+by Heri Rudini using image-editing and painting software. These
+human-authored contributions may include visual corrections,
+redrawing, painting, compositing, cropping, restructuring,
+character and scene adjustments, removal of unwanted elements,
+consistency corrections, and other creative modifications.
+
+The final illustrations therefore represent a combination of
+AI-assisted source material and substantial human creative work.
+
+Heri Rudini retains rights in his original human-authored creative
+contributions to the illustrations, including the creative concepts,
+scene descriptions, character specifications, selection,
+arrangement, editing, compositing, painting, modification, and other
+creative contributions, to the extent protected by applicable law.
+
+The copyright status of any material that is purely AI-generated
+without sufficient human authorship is subject to the law applicable
+in the relevant jurisdiction.
+
+The illustrations may not be reproduced, redistributed, published,
+modified for redistribution, or used commercially without prior
+written permission from Heri Rudini, except where a specific element
+is independently determined to be in the public domain or otherwise
+permitted by applicable law.
+
+The permissions and restrictions applicable to the Indonesian
+translation in PART 2 do not grant any additional rights to the
+illustrations.
 
 ─────────────────────────────────────────────────────────────
+PART 4 — PROJECT WEBSITE AND SOURCE CODE
+─────────────────────────────────────────────────────────────
+
+The website source code, HTML, CSS, JavaScript, configuration files,
+documentation, and other original non-literary source materials in
+this repository are copyright © 2023–2026 Heri Rudini, unless otherwise
+stated in an individual file.
+
+Third-party libraries, fonts, assets, and other materials remain
+subject to their respective licenses and copyright terms.
+
+Nothing in this license grants rights to third-party materials.
+
+
+─────────────────────────────────────────────────────────────
+CONTACT
+─────────────────────────────────────────────────────────────
+
+For licensing, republication, translation, commercial use, or other
+permissions not expressly granted above, contact:
+
+    Heri Rudini
+    herirudini@live.com
